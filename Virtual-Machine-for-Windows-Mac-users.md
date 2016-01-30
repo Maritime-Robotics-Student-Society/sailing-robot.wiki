@@ -6,7 +6,7 @@ For Windows user:
 
  Use Virtual Machine with VirtualBox 
  * Download a copy of VirtualBox from <https://www.virtualbox.org>
- * Download [64 bit version](https://drive.google.com/file/d/0B_ULD8CBaw26TEpqUG1McGs5aVU/view) [32 bit version](https://drive.google.com/file/d/0B_ULD8CBaw26WENjcUFkcm94a28/view)
+ * Download [64 bit version](https://drive.google.com/file/d/0B_ULD8CBaw26TEpqUG1McGs5aVU/view) or [32 bit version](https://drive.google.com/file/d/0B_ULD8CBaw26WENjcUFkcm94a28/view) based on your need
  * Open VirtualBox app and import the image you have just downloaded
 
 ![](http://g.recordit.co/ryoCf5ijFP.gif)
