@@ -11,7 +11,7 @@ For Windows user:
 
 ![](http://g.recordit.co/ryoCf5ijFP.gif)
 
-* login: `wiki`
+* login: `viki`
 
 * password: `viki`
 
