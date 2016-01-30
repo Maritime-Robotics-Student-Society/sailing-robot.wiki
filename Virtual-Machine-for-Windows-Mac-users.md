@@ -11,6 +11,10 @@ For Windows user:
 
 ![](http://g.recordit.co/ryoCf5ijFP.gif)
 
+* login: `wiki`
+
+* password: `viki`
+
 **************************
 For Mac OS user:
 
