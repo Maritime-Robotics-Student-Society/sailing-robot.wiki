@@ -29,8 +29,11 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
     - estimate of the position based on imu and gps
 
 ## Parameters
-deadzone
+`navigation\deadzone`: angle area from going directly upwind to the end of the deadzone (the total angular area of the deadzone is therefore 2*navigation\deadzone)
 
+`navigation\tackline_distance`: The definition where we change tack when going upwind is based on crossing a line parallel to the wind direction, going through a point at a given distance to the waypoint
+
+`boat\sheet_length`: Example for a boat size based parameter
 
 
 
