@@ -1,11 +1,35 @@
+An overview of the nodes and topics is in our repository: [Node Overview](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/blob/master/notes/node-overview.svg) (open with inkscape)
+
 ## Topics
 `sailing_state` Data type: `[string]`
    - `'normal'` sail towards goal heading
    - `'tack_to_port_tack'` and `'tack_to_tbd_tack'`overwrites goal heading
 
+`wind_apparent` Data type: `[float]`
+   - angle 0 to 360 degrees, giving the wind direction relative to the boat (see [figure](https://drive.google.com/file/d/0B0FZNysk4zLXdkdtZkQtbmV0ekU/view?usp=sharing) )
 
+`wind_global` Data type: `[float]`
+   - angle 0 to 360 degrees, giving an estimate of the actual wind direction (see [figure](https://drive.google.com/file/d/0B0FZNysk4zLXdkdtZkQtbmV0ekU/view?usp=sharing) )
+
+`imu` Data type: self defined msg
+    - accx [Float32]
+    - accy [Float32]
+    - accz [Float32]
+    - gyrox [Float32]
+    - gyroy [Float32]
+    - gyroz [Float32]
+    - magx [Float32]
+    - magy [Float32]
+    - magz [Float32]
+
+`gps` Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
+    - rough position from the gps
+
+`position` Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
+    - estimate of the position based on imu and gps
 
 ## Parameters
+deadzone
 
 
 
