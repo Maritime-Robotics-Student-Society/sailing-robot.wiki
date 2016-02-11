@@ -9,6 +9,7 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 
 `wind_apparent` Data type: `[float]`
    - angle 0 to 360 degrees, giving the wind direction relative to the boat
+
 `wind_global` Data type: `[float]`
    - angle 0 to 360 degrees, giving an estimate of the actual wind direction 
 
