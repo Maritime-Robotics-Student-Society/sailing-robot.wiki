@@ -5,11 +5,12 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
    - `'normal'` sail towards goal heading
    - `'tack_to_port_tack'` and `'tack_to_tbd_tack'`overwrites goal heading
 
-`wind_apparent` Data type: `[float]`
-   - angle 0 to 360 degrees, giving the wind direction relative to the boat (see [figure](https://drive.google.com/file/d/0B0FZNysk4zLXdkdtZkQtbmV0ekU/view?usp=sharing) )
+![figure](https://i.imgur.com/71DReuel.png)
 
+`wind_apparent` Data type: `[float]`
+   - angle 0 to 360 degrees, giving the wind direction relative to the boat
 `wind_global` Data type: `[float]`
-   - angle 0 to 360 degrees, giving an estimate of the actual wind direction (see [figure](https://drive.google.com/file/d/0B0FZNysk4zLXdkdtZkQtbmV0ekU/view?usp=sharing) )
+   - angle 0 to 360 degrees, giving an estimate of the actual wind direction 
 
 `heading` Data type: `[float32]`
    - angle 0 to 360 degrees, giving the current heading of the boat; 0 degrees is North
