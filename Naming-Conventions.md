@@ -2,19 +2,23 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 
 
 ## Topics
-* [current_wp](#current_wp)
 * [sailing_state](#sailing_state)
 * [wind_apparent](#wind_apparent)
 * [wind_global](#wind_global)
 * [heading](#heading)
 * [goal_heading](#goal_heading)
 * [imu](#imu)
+* [velocity](#velocity)
+* [current_wp](#current_wp)
 * [gps](#gps)
 * [position](#position)
 * [PoS_control](#PoS_control)
 * [tack_sail](#tack_sail)
 * [rudder_control](#rudder_control)
 * [tack_rudder](#tack_rudder)
+
+
+
 
 ##### `sailing_state` 
 Data type: `[string]`
@@ -52,6 +56,16 @@ Data type: self defined msg
 * magy [Float32]
 * magz [Float32]
 
+##### `velocity`
+Data type: self defined msg
+* velx [Float32]
+* vely [Float32]
+* velz [Float32]
+
+##### `current_wp`
+Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
+    - next point the path planning wants the boat to head to
+
 ##### `gps` 
 Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
     - rough position from the gps
@@ -60,9 +74,22 @@ Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
 Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
     - estimate of the position based on imu and gps
 
+##### `PoS_control`
+Data type: [Float32]
+In degrees, giving the angle at which the sail should be, based on current heading and wind speed (see figure above)
 
 
+##### `tack_sail` (OVERWRITES: PoS_control)
+Data type: [Float32]
+In degrees, giving the angle at which the sail should be for completing a tack
 
+##### `rudder_control`
+Data type: [Float32]
+In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
+
+##### `tack_rudder` (OVERWRITES: rudder_control)
+Data type: [Float32]
+In degrees, giving the rudder angle for completing a tack manoeuvre
 
 ## Parameters
 ##### `navigation\deadzone`
