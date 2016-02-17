@@ -8,4 +8,5 @@ This short [tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/index.html) can h
 * Use search engine like Google and Bing
 * Ask help from the community like [AskUbuntu](http://askubuntu.com)
 
+##Basic idea about Git
 Understand workflow of git with this short [guide](https://guides.github.com/introduction/flow/)
