@@ -2,6 +2,20 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 
 
 ## Topics
+* [current_wp](#current_wp)
+* [sailing_state](#sailing_state)
+* [wind_apparent](#wind_apparent)
+* [wind_global](#wind_global)
+* [heading](#heading)
+* [goal_heading](#goal_heading)
+* [imu](#imu)
+* [gps](#gps)
+* [position](#position)
+* [PoS_control](#PoS_control)
+* [tack_sail](#tack_sail)
+* [rudder_control](#rudder_control)
+* [tack_rudder](#tack_rudder)
+
 ##### `sailing_state` 
 Data type: `[string]`
    - `'normal'` sail towards goal heading
