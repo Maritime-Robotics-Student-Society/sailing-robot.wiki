@@ -55,7 +55,7 @@ Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
 angle area from going directly upwind to the end of the deadzone (the total angular area of the deadzone is therefore 2*navigation\deadzone)
 
 ##### `navigation\tackline_distance` 
-The definition where we change tack when going upwind is based on crossing a line parallel to the wind direction, going through a point at a given distance to the waypoint
+The definition where we change tack when going upwind is based on crossing a line parallel to the wind direction, going through a point at a given distance to the waypoint. See [tacking overview]( sailing-robot/notes/upwind-tactics.svg )
 
 ##### `boat\sheet_length` 
 Example for a boat size based parameter
