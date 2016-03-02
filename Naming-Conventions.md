@@ -92,7 +92,14 @@ Data type: [Float32]
 In degrees, giving the rudder angle for completing a tack manoeuvre
 
 ## Parameters
-##### `navigation\deadzone`
+The parameters are defined in yaml files in the launch/parameters folder.
+A few notes on parameters:
+* getting parameters from the parameter server takes noticeably time (tens of ms), so don't use it in loops
+* parameters are values that may change from experiment to experiment, but not during the experiment
+* think python dictionary! Parameters can be interpreted as python dictionaries containing python dictionaries...
+* more information: [ROS wiki](http://wiki.ros.org/Parameter%20Server)
+
+##### `navigation/deadzone`
 angle area from going directly upwind to the end of the deadzone (the total angular area of the deadzone is therefore 2*navigation\deadzone)
 
 ##### `navigation\tackline_distance` 
