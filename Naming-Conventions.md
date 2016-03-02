@@ -100,12 +100,12 @@ A few notes on parameters:
 * more information: [ROS wiki](http://wiki.ros.org/Parameter%20Server)
 
 ##### `navigation/deadzone`
-angle area from going directly upwind to the end of the deadzone (the total angular area of the deadzone is therefore 2*navigation\deadzone)
+angle area from going directly upwind to the end of the deadzone (the total angular area of the deadzone is therefore 2*navigation/deadzone)
 
-##### `navigation\tackline_distance` 
-The definition where we change tack when going upwind is based on crossing a line parallel to the wind direction, going through a point at a given distance to the waypoint. See [tacking overview]( sailing-robot/notes/upwind-tactics.svg )
+##### `navigation/tackline_distance` 
+The definition where we change tack when going upwind is based on crossing a line parallel to the wind direction, going through a point at a given distance to the waypoint. See [tacking overview](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/blob/master/notes/upwind-tactics.svg)
 
-##### `boat\sheet_length` 
+##### `boat/sheet_length` 
 Example for a boat size based parameter
 
 
