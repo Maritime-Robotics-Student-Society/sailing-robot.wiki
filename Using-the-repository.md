@@ -17,4 +17,6 @@ To run the tests:
 
     catkin_make run_tests
 
-TBD: launching nodes
+To launch the nodes
+
+    roslaunch highlevel_control sail-across-boldrewood.launch
