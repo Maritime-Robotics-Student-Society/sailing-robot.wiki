@@ -1,1 +1,3 @@
-Welcome to the sailing-robot wiki!
+See:
+- [Using the repository](Using-the-repository) to get started with the code.
+- [Naming conventions](Naming-conventions) for descriptions of topics and parameters
