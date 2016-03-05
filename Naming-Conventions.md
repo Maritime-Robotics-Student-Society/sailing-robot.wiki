@@ -4,9 +4,10 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 ## Topics
 * [sailing_state](#sailing_state)
 * [wind_direction_apparent](#wind_direction_apparent)
-* [wind_direction_global](#wind_direction_global)
+* [wind_direction_global](#wind_direction_real)
+* [wind_direction_average](#wind_direction_average)
 * [wind_speed_apparent](#wind_speed_apparent)
-* [wind_speed_global](#wind_speed_global)
+* [wind_speed_global](#wind_speed_real)
 * [heading](#heading)
 * [goal_heading](#goal_heading)
 * [imu](#imu)
