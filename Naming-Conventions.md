@@ -108,7 +108,17 @@ The definition where we change tack when going upwind is based on crossing a lin
 ##### `boat/sheet_length` 
 Example for a boat size based parameter
 
+##### `rudder`
+###### `../control/gains`
+PID controller gain of rudder: Kp, Ki, Kd
+###### `../control/limits`
+PID controller limits: maximum angle of rudder -90 to 90 `degrees`
 
+##### `sail`
+###### `../control/gains`
+PID controller gain of sail: Kp, Ki, Kd
+###### `../control/gains`
+PID controller limits: maximum position of sail -90 to 90 `degrees`
 
 ## Internal variables
 
