@@ -3,8 +3,10 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 
 ## Topics
 * [sailing_state](#sailing_state)
-* [wind_apparent](#wind_apparent)
-* [wind_global](#wind_global)
+* [wind_direction_apparent](#wind_direction_apparent)
+* [wind_direction_global](#wind_direction_global)
+* [wind_speed_apparent](#wind_speed_apparent)
+* [wind_speed_global](#wind_speed_global)
 * [heading](#heading)
 * [goal_heading](#goal_heading)
 * [imu](#imu)
@@ -21,20 +23,29 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 
 
 ##### `sailing_state` 
-Data type: `[string]`
+Data type: `[String]`
    - `'normal'` sail towards goal heading
    - `'tack_to_port_tack'` and `'tack_to_stbd_tack'`overwrites goal heading
 
-##### `wind_apparent` 
+##### `wind_direction_apparent` 
 Data type: `[float]`
    - angle 0 to 360 degrees, giving the direction the wind is coming from, relative to the boat; 0 degrees means boat is heading directly upwind (see figure below)
 
-##### `wind_global` 
-Data type: `[float]`
+##### `wind_direction_global` 
+Data type: `[Float32]`
    - angle 0 to 360 degrees, giving an estimate of the actual direction the wind is coming from, 0 degrees is North (see figure below)
 
+##### `wind_speed_apparent`
+Data type: `[Float32]`
+   - Speed in m/s
+
+##### `wind_speed_global`
+Data type: `[Float32]`
+   - Speed in m/s
+
+
 ##### `heading` 
-Data type: `[float32]`
+Data type: `[Float32]`
    - angle 0 to 360 degrees, giving the current heading of the boat; 0 degrees is North (see figure below)
 
 ##### `goal_heading` 
