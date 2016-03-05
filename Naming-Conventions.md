@@ -119,6 +119,10 @@ PID controller limits: maximum angle of rudder -90 to 90 `degrees`
 PID controller gain of sail: Kp, Ki, Kd
 ###### `../control/gains`
 PID controller limits: maximum position of sail -90 to 90 `degrees`
+###### `../sheet_length`
+Sail sheet length
+###### `../winch_diameter`
+Diameter of the winch: 38 mm
 
 ## Internal variables
 
