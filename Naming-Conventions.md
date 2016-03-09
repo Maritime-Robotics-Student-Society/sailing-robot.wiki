@@ -109,37 +109,14 @@ Data type: [Float32]
 In degrees, giving the rudder angle for completing a tack manoeuvre
 
 ## Parameters
-The parameters are defined in yaml files in the launch/parameters folder.
+The parameters are defined in yaml files in the src/highlevel_control/launch/parameters folder.
 A few notes on parameters:
+* make sure you add a comment above each parameter, explaining it and specifying what units it is in
 * getting parameters from the parameter server takes noticeably time (tens of ms), so don't use it in loops
 * parameters are values that may change from experiment to experiment, but not during the experiment
 * think python dictionary! Parameters can be interpreted as python dictionaries containing python dictionaries...
 * more information: [ROS wiki](http://wiki.ros.org/Parameter%20Server)
 
-##### `navigation/deadzone`
-angle area from going directly upwind to the end of the deadzone (the total angular area of the deadzone is therefore 2*navigation/deadzone)
-
-##### `navigation/tackline_distance` 
-The definition where we change tack when going upwind is based on crossing a line parallel to the wind direction, going through a point at a given distance to the waypoint. See [tacking overview](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/blob/master/notes/upwind-tactics.svg)
-
-##### `boat/sheet_length` 
-Example for a boat size based parameter
-
-##### `rudder`
-###### `../control/gains`
-PID controller gain of rudder: Kp, Ki, Kd
-###### `../control/limits`
-PID controller limits: maximum angle of rudder -90 to 90 `degrees`
-
-##### `sail`
-###### `../control/gains`
-PID controller gain of sail: Kp, Ki, Kd
-###### `../control/gains`
-PID controller limits: maximum position of sail -90 to 90 `degrees`
-###### `../sheet_length`
-Sail sheet length
-###### `../winch_diameter`
-Diameter of the winch: 38 mm
 
 ## Internal variables
 
