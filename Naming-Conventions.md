@@ -80,15 +80,15 @@ Data type: self defined msg
 * velz [Float32]
 
 ##### `current_wp`
-Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
+Data type: [nmeaNavSatFix](http://wiki.ros.org/nmea_navsat_driver)
     - next point the path planning wants the boat to head to
 
 ##### `gps` 
-Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
+Data type: [nmeaNavSatFix](http://wiki.ros.org/nmea_navsat_driver)
     - rough position from the gps
 
 ##### `position` 
-Data type: [nmeaNavSat](http://wiki.ros.org/nmea_navsat_driver)
+Data type: [nmeaNavSatFix](http://wiki.ros.org/nmea_navsat_driver)
     - estimate of the position based on imu and gps
 
 ##### `PoS_control`
