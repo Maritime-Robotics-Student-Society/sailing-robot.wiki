@@ -101,7 +101,7 @@ Data type: [Float32]
 In degrees, giving the angle at which the sail should be for completing a tack
 
 ##### `rudder_control`
-Data type: [Float32]
+Data type: [UInt16]
 In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
 
 ##### `tack_rudder` (OVERWRITES: rudder_control)
