@@ -19,4 +19,4 @@ To run the tests:
 
 To launch the nodes
 
-    roslaunch highlevel_control sail-across-boldrewood.launch
+    roslaunch highlevel_control test-all-systems.launch
