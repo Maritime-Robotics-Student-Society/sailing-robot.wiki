@@ -95,6 +95,9 @@ Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navs
 Data type: [Float32]
 In degrees, giving the angle at which the sail should be, based on current heading and wind speed (see figure above)
 
+##### `sail_servo`
+Data type: [UInt16]
+In degrees, giving winch servo the control angle
 
 ##### `tack_sail` (OVERWRITES: PoS_control)
 Data type: [Float32]
