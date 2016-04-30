@@ -1,7 +1,7 @@
 # Good Afternoon
 Below are the schematics for each component, all in swaggy PNG form. Use the Table o Links to get to the ones you want quicker than it'll take you to scroll the page and stop scrolling at the one you want, plus maybe some additional corrections if you scroll too far or not far enough. This is all possible thanks to technology. Thanks technology. (You're welcome Sim -- Technology)
 
-![Circuit.png](http://bit.ly/24cWqGf) //https://img42.com/eiiSu
+![Circuit.png](http://bit.ly/24cWqGf) <!--https://img42.com/eiiSu-->
 
 # Disclaimer
 Whatever you see below you is the first draft of this whole thing. So don't bother looking at this,
