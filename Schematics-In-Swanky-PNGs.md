@@ -1,10 +1,10 @@
 # Good Afternoon
 Below are the schematics for each component, all in swaggy PNG form. Use the Table o Links to get to the ones you want quicker than it'll take you to scroll the page and stop scrolling at the one you want, plus maybe some additional corrections if you scroll too far or not far enough. This is all possible thanks to technology. Thanks technology. (You're welcome Sim -- Technology)
 
-<a name="circuit" href="http://bit.ly/24cWqGf" target="_blank">
-![Circuit.png](http://bit.ly/24cWqGf)
+<a name="circuit" href="http://bit.ly/24cY62A" target="_blank">
+![Circuit.png](http://bit.ly/24cY62A)
 </a>
-<!-- https://img42.com/eiiSu -->
+<!-- https://img42.com/cgig3 -->
 (Click on it for full size; opens in a new tab)
 
 <!--
