@@ -3,7 +3,7 @@ Below are the schematics for each component, all in swaggy PNG form. Use the Tab
 
 # Table o Links
 1. [Sensors](#sensors)
-  1. [Wind Speed Sensor Dot Pea En Gee](#windSensor)
+  1. [Wind Speed Sensor Dot Pea En Gee](#windSpeed)
   1. [Wind Direction Sensor Dot Pine Elf Goddess](#windDirection)
 1. [Servos](#servos)
   1. [Winch Servo Dot Peri-peri-flavoured Enriched Gobstopper](#winchServo)
