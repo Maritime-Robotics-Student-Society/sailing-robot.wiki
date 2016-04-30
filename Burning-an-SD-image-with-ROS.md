@@ -9,7 +9,7 @@ Raspberry Pi (both 1 and 2) require microSD cards to operate. A minimum of 8GB i
 
 ##Formatting the SD card#
 
-*Note: these instructions are valid for Windows, to format through MAC the procedure is similar.  
+*Note: these instructions are valid for Windows, to format using MAC the procedure is similar.  
 For Linux, follow the instructions on "Initialise Your SD Card" on http://qdosmsq.dunbar-it.co.uk/blog/2013/06/noobs-for-raspberry-pi/*
 
 Download the official SD card formatter from https://www.sdcard.org/downloads/formatter_4/ and install it through the setup.exe file.
