@@ -1,7 +1,3 @@
----
-# Forewarning
-This isn't completed yet. Please hold.
----
 # Good Afternoon
 Below are the schematics for each component, all in swaggy PNG form. Use the Table o Links to get to the ones you want quicker than it'll take you to scroll the page and stop scrolling at the one you want, plus maybe some additional corrections if you scroll too far or not far enough. This is all possible thanks to technology. Thanks technology. (You're welcome Sim)
 
@@ -19,8 +15,8 @@ Below are the schematics for each component, all in swaggy PNG form. Use the Tab
 ## <a name="windDirection"></a>Wind Direction Sensor
 ![Wind Speed Sensor dot Pingu](http://bit.ly/26E94gp)
 
-# <a name="servos"></a>Servos (from )
+# <a name="servos"></a>Servos (from https://img42.com/collection/39pf7)
 ## <a name="winchServo"></a>Winch Servo
-![Winch Servo dot Ping Pong]()
+![Winch Servo dot Ping Pong](http://bit.ly/1SRdR6L)
 ## <a name="rudderServo"></a>Rudder Servo
-![Rudder Servo dot jpeg haha just kidding it's still PNG]()
+![Rudder Servo dot jpeg haha just kidding it's still PNG](http://bit.ly/26ElPaz)
