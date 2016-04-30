@@ -29,7 +29,7 @@ Data type: `[String]`
    - `'tack_to_port_tack'` and `'tack_to_stbd_tack'`overwrites goal heading
 
 ##### `wind_direction_apparent` 
-Data type: `[float]`
+Data type: `[Float64]`
    - angle 0 to 360 degrees, giving the direction the wind is coming from, relative to the boat; 0 degrees means boat is heading directly upwind (see figure below)
 
 ##### `wind_direction_real` 
@@ -42,7 +42,7 @@ Data type: `[Float32]`
 
 
 ##### `wind_speed_apparent`
-Data type: `[Float32]`
+Data type: `[Float64]`
    - Speed in m/s
 
 ##### `wind_speed_real`
