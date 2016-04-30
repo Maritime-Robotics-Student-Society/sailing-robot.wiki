@@ -16,6 +16,7 @@ Download the official SD card formatter from https://www.sdcard.org/downloads/fo
 
 The program will appear on the start menu with the name **SDFormatter**, run it and choose the drive letter of your SD card.  
 **BE CAREFUL TO CHOOSE THE RIGHT ONE, ALL DATA WILL BE ERASED FROM THE SELECTED DRIVE**.
+
 Press the *Format* button and eventually confirm any prompt that may appear.
 
 Connect the microSD card to the PC. You can use an external adapter or the slot present in most PCs. You may require a microSD to SD adapter on this purpose.
