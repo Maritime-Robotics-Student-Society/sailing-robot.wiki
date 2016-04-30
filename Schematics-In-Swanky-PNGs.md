@@ -4,6 +4,7 @@ Below are the schematics for each component, all in swaggy PNG form. Use the Tab
 ![Circuit.png](http://bit.ly/24cWqGf)
 <!-- https://img42.com/eiiSu -->
 
+<!--
 # Disclaimer
 Whatever you see below you is the first draft of this whole thing. So don't bother looking at this,
 # Good Afternoon
@@ -34,3 +35,4 @@ Below are the schematics for each component, all in swaggy PNG form. Use the Tab
 ![Winch Servo dot Ping Pong](http://bit.ly/1SRdR6L)
 ## <a name="rudderServo"></a>Rudder Servo
 ![Rudder Servo dot jpeg haha just kidding it's still PNG](http://bit.ly/26ElPaz)
+-->
