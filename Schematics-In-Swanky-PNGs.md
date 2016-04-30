@@ -1,0 +1,22 @@
+# Good Afternoon
+Below are the schematics for each component, all in swaggy PNG form. Use the Table o Links to get to the ones you want quicker than it'll take you to scroll the page and stop scrolling at the one you want, plus maybe some additional corrections if you scroll too far or not far enough. This is all possible thanks to technology. Thanks technology. (You're welcome Sim)
+
+# Table o Links
+1. [Sensors](#sensors)
+  1. [Wind Speed Sensor Dot Pea En Gee](#windSensor)
+  1. [Wind Direction Sensor Dot Pine Elf Goddess](#windDirection)
+1. [Servos](#servos)
+  1. [Winch Servo Dot Peri-peri-flavoured Enriched Gobstopper](#winchServo)
+  1. [Rudder Servo Dot People Eat Gas](#rudderServo)
+
+# <a name="sensors"></a>Sensors (from https://img42.com/collection/O9B9E)
+## <a name="windSpeed"></a>Wind Speed Sensor
+![Wind Direction Sensor dot PNG](http://bit.ly/1TbLZr6)
+## <a name="windDirection"></a>Wind Direction Sensor
+![Wind Speed Sensor dot Pingu](http://bit.ly/26E94gp)
+
+# <a name="servos"></a>Servos (from )
+## <a name="winchServo"></a>Winch Servo
+![Winch Servo dot Ping Pong]()
+## <a name="rudderServo"></a>Rudder Servo
+![Rudder Servo dot jpeg haha just kidding it's still PNG]()
