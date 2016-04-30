@@ -55,7 +55,7 @@ Data type: `[Float32]`
    - angle 0 to 360 degrees, giving the current heading of the boat; 0 degrees is North (see figure below)
 
 ##### `goal_heading` 
-Data type: `[float32]`
+Data type: `[Float32]`
    - angle 0 to 360 degrees, heading that the boat is currently trying to achieve; 0 degrees is North (see figure below)
 
 
@@ -104,7 +104,7 @@ Data type: [Float32]
 In degrees, giving the angle at which the sail should be for completing a tack
 
 ##### `rudder_control`
-Data type: [UInt16]
+Data type: [Int16]
 In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
 
 ##### `tack_rudder` (OVERWRITES: rudder_control)
