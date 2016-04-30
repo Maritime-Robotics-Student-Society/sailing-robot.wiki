@@ -1,4 +1,4 @@
-# Good Afternoon
+Here be the shematic for the entire circuit, in a swaggy PNG.
 
 <a name="circuit" href="http://bit.ly/24cY62A" target="_blank">
 ![Circuit.png](http://bit.ly/24cY62A)
