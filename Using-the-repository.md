@@ -19,4 +19,4 @@ To run the tests:
 
 To launch the nodes
 
-    roslaunch highlevel_control test-all-systems.launch
+    roslaunch sailing_robot test-all-systems.launch
