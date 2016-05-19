@@ -18,6 +18,7 @@
 - (For myself) rename battery pack to power bank. Cuz that's what it is. A power bank.
 - The ground of the battery pack (aka the To_battery_pack port) is also connected to th-wait. Can I even connect the <del> battery pack</del>power bank ground to the USB ground? Or do I wire it to one of the GND IO pins? I wire it to the GND IO pin right
 - I'll add more Things 2 Note if I can think up more Things to Note about.
+
 <!--
 # Disclaimer
 Whatever you see below you is the first draft of this whole thing. So don't bother looking at this,
