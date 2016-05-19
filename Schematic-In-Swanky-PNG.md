@@ -1,7 +1,7 @@
 Here be the shematic for the entire circuit, in a swaggy PNG.
 
 <a name="circuit" href="http://bit.ly/24cY62A" target="_blank">
-![Circuit.png](http://bit.ly/24cY62A)
+![Is your Internet that bad damn](http://bit.ly/24cY62A)
 </a>
 <!-- https://img42.com/cgig3 -->
 (Click on it for full size; opens in a new tab)
