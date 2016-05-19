@@ -1,11 +1,23 @@
-Here be the shematic for the entire circuit, in a swaggy PNG.
+## Here be the schematic for the entire circuit, in a swaggy PNG.
+## The circuit itself is still a WIP.
 
-<a name="circuit" href="http://bit.ly/24cY62A" target="_blank">
-![Is your Internet that bad damn](http://bit.ly/24cY62A)
+<a name="circuit" href="http://bit.ly/1OP9Z7P" target="_blank">
+![Is your Internet that bad damn](http://bit.ly/1OP9Z7P)
 </a>
-<!-- https://img42.com/cgig3 -->
+<!-- https://img42.com/Z1zvj -->
 (Click on it for full size; opens in a new tab)
 
+## Port term explanations:
+- RPi_USB_5V: The 5V rail from the RPi's USB cable, which powers the Arduinos
+- RPi_USB_GND: The ground rail from the RPi's USB cable, which powers the Arduinos
+- 5V: A 5V rail from the RPi's IO pins
+- GND: A ground rail from the RPi's IO pins
+- {From,To}_battery_pack: Do I really need to explain this
+
+## Things to Note:
+- (For myself) rename battery pack to power bank. Cuz that's what it is. A power bank.
+- The ground of the battery pack (aka the To_battery_pack port) is also connected to th-wait. Can I even connect the <del> battery pack</del>power bank ground to the USB ground? Or do I wire it to one of the GND IO pins? I wire it to the GND IO pin right
+- I'll add more Things 2 Note if I can think up more Things to Note about.
 <!--
 # Disclaimer
 Whatever you see below you is the first draft of this whole thing. So don't bother looking at this,
