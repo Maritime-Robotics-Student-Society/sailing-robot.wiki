@@ -1,4 +1,24 @@
 ## Here be the schematic for the entire circuit, in a swaggy PNG.
+
+## Pins
+### IMU
+| IMU    | RasPi      |
+| ------ |:----------:| 
+| SCL    | SCL ( GPIO 0; P1-3)  |
+| SDA    | SDA (GPIO 1; P1-5) |
+| GND    | GND (P1-6) |
+| VIN    | 3.3V (P1-1) |
+
+### GPS
+| GPS    | RasPi      |
+| ------ |:----------:|
+| VCC    | 3.3V (P1-1) |
+| GND    | GND (P1-6) |
+| RX     | TX (GPIO 14; P1-8) |
+| TX     | RX (GPIO 15; P1-10) |
+
+
+
 ## The circuit itself is still a WIP.
 
 <a name="circuit" href="http://bit.ly/1OP9Z7P" target="_blank">
