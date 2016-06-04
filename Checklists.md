@@ -7,7 +7,7 @@
 * Correctly flashed Arduino
 * Plug arduino in RPi USB
 * Power supply to servo motors
-* Test rudder, sail servo
+* Test rudder, sail servo (use rostopic pub /topic_name std_msgs/Int16 $value)
 * Connect Wind speed sensor, test
 * Connect Wind direction sensor, test
 * Connect IMU, test compass
