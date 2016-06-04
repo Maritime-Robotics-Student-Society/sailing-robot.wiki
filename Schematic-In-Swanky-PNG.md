@@ -6,6 +6,7 @@
 </a>
 <!-- https://img42.com/Z1zvj -->
 (Click on it for full size; opens in a new tab)
+/!\ the wind speed sensor have to be wired on pin 3 instead of pin 2.
 
 ## Port term explanations:
 - RPi_USB_5V: The 5V rail from the RPi's USB cable, which powers the Arduinos
