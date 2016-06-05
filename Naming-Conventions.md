@@ -15,6 +15,7 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 * [current_wp](#current_wp)
 * [gps](#gps)
 * [position](#position)
+* [position_error](#position_error)
 * [PoS_control](#PoS_control)
 * [tack_sail](#tack_sail)
 * [rudder_control](#rudder_control)
@@ -90,6 +91,11 @@ Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navs
 ##### `position` 
 Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navsat_driver)
     - estimate of the position based on imu and gps
+
+
+##### `position_error`
+Data type: [Float32]
+In meters, giving the absolute error in global position. 
 
 ##### `PoS_control`
 Data type: [Float32]
