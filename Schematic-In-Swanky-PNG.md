@@ -30,7 +30,25 @@
 | Wind Speed Output (Green)  | P3         |
 | Wind Direction Input (Red) | A0         |
 
-## Circuit Schematic (for Arduinos)
+## Pinout Schematics
+<div style="display: inline-block; width: 50%">
+  <a name="circuit" href="http://bit.ly/24ATzlm">
+    <img title="Sensors pinouts" alt="Sensors pinouts" src="http://bit.ly/24ATzlm"></img>
+  </a>
+</div>
+<div style="display: inline-block; width: 50%">
+  <a name="circuit" href="http://bit.ly/1Yahic8">
+    <img title="Sensors pinouts" alt="Sensors pinouts" src="http://bit.ly/1Yahic8"></img>
+  </a>
+</div>
+<a name="circuit" href="http://bit.ly/1Yfe6fx">
+![RPi pinouts](http://bit.ly/1Yfe6fx)
+</a>
+
+Click on each of them for full size; does not open in a new tab be warned
+
+<!-- 
+This is the second half of the 2nd draft, which originally continued from the tables above
 
 <a name="circuit" href="http://bit.ly/1WFafsN">
 ![Is your Internet that bad damn](http://bit.ly/1WFafsN)
@@ -49,6 +67,8 @@
 - Both Unos are model R3s.
 - The RPi is an RPi 3 Model B.
 - (For myself) make schematic pics for the RPi, and beautify the ones for the Unos.
+
+-->
 
 <!--
 # Disclaimer
