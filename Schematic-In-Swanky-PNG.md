@@ -48,6 +48,7 @@
 - There are two separate Unos; one works the sensors and the other works the servos. The labels for them in the schematics, Uno 1 and 2 are just meant to further show that they are distinct.
 - Both Unos are model R3s.
 - The RPi is an RPi 3 Model B.
+- (For myself) make schematic pics for the RPi, and beautify the ones for the Unos.
 
 <!--
 # Disclaimer
