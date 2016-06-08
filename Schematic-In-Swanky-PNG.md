@@ -30,19 +30,18 @@
 | Wind Speed Output (Green)  | P3         |
 | Wind Direction Input (Red) | A0         |
 
-## Pinout Schematics
-<div style="display: inline-block; width: 50%">
-  <a name="circuit" href="http://bit.ly/24ATzlm">
-    <img title="Sensors pinouts" alt="Sensors pinouts" src="http://bit.ly/24ATzlm"></img>
-  </a>
-</div>
-<div style="display: inline-block; width: 50%">
-  <a name="circuit" href="http://bit.ly/1Yahic8">
-    <img title="Sensors pinouts" alt="Sensors pinouts" src="http://bit.ly/1Yahic8"></img>
-  </a>
-</div>
-<a name="circuit" href="http://bit.ly/1Yfe6fx">
-![RPi pinouts](http://bit.ly/1Yfe6fx)
+## Pinouts
+### For the Servos
+<a name="circuit" href="http://bit.ly/24ATzlm" title="Servos pinouts">
+  ![Sensors pinouts](http://bit.ly/24ATzlm)
+</a>
+### For the Sensors
+<a name="circuit" href="http://bit.ly/1Yahic8" title="Sensors pinouts">
+  ![Sensors pinouts](http://bit.ly/1Yahic8)
+</a>
+### For the RPi
+<a name="circuit" href="http://bit.ly/1Yfe6fx" title="RPi pinouts">
+  ![RPi pinouts](http://bit.ly/1Yfe6fx)
 </a>
 
 Click on each of them for full size; does not open in a new tab be warned
