@@ -21,20 +21,17 @@
 
 ## The circuit itself is still a WIP.
 
-<a name="circuit" href="http://bit.ly/1WFafsN" target="_blank">
+<a name="circuit" href="http://bit.ly/1WFafsN">
 ![Is your Internet that bad damn](http://bit.ly/1WFafsN)
 </a>
-(Click on it for full size; opens in a new tab)
+(Click on it for full size; does not open in a new tab be warned)
 
 ## Port term explanations:
 - RPi_USB_5V: The 5V rail from the RPi's USB cable, which powers the Arduinos
 - RPi_USB_GND: The ground rail from the RPi's USB cable, which powers the Arduinos
 - RPi_GND: One of the GND pins on the RPi (Pins 1-6)
 - 5V: A 5V rail from the RPi's IO pins (Pins 2,4)
-- {From,To}_battery_pack: Do I really need to explain this
-
-## Things to Note:
-- I'll add more Things 2 Note if I can think up more Things to Note about.
+- {From,To}_power_bank: Do I really need to explain this
 
 <!--
 # Disclaimer
