@@ -1,6 +1,6 @@
 ## Here be the schematic for the entire circuit, in a swaggy PNG.
 
-## Pins
+## Pinouts (to RPi)
 ### IMU
 | IMU    | RPi      |
 | ------ |:----------:| 
@@ -17,9 +17,20 @@
 | RX     | TX (GPIO 14; P1-8) |
 | TX     | RX (GPIO 15; P1-10) |
 
+## Pinouts (to Arduinos)
+### Servos
+| Servo                  | Uno 1      |
+| ------                 |:----------:|
+| Winch Output (Orange)  | P9         |
+| Rudder Output (Orange) | P10        |
 
+### Sensors
+| Sensor                     | Uno 2      |
+| ------                     |:----------:|
+| Wind Speed Output (Green)  | P3         |
+| Wind Direction Input (Red) | A0         |
 
-## The circuit itself is still a WIP.
+## Circuit Schematic (for Arduinos)
 
 <a name="circuit" href="http://bit.ly/1WFafsN">
 ![Is your Internet that bad damn](http://bit.ly/1WFafsN)
@@ -32,6 +43,11 @@
 - RPi_GND: One of the GND pins on the RPi (Pins 1-6)
 - 5V: A 5V rail from the RPi's IO pins (Pins 2,4)
 - {From,To}_power_bank: Do I really need to explain this
+
+## Things to Note:
+- There are two separate Unos; one works the sensors and the other works the servos. The labels for them in the schematics, Uno 1 and 2 are just meant to further show that they are distinct.
+- Both Unos are model R3s.
+- The RPi is an RPi 3 Model B.
 
 <!--
 # Disclaimer
