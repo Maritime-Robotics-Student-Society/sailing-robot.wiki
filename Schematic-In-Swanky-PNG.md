@@ -40,8 +40,8 @@
   ![Sensors pinouts](http://bit.ly/1Yahic8)
 </a>
 ### For the RPi
-<a name="circuit" href="http://bit.ly/1Yfe6fx" title="RPi pinouts">
-  ![RPi pinouts](http://bit.ly/1Yfe6fx)
+<a name="circuit" href="http://bit.ly/1OeJ59B" title="RPi pinouts">
+  ![RPi pinouts](http://bit.ly/1OeJ59B)
 </a>
 
 Click on each of them for full size; does not open in a new tab be warned
