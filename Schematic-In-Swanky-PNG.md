@@ -4,8 +4,8 @@
 ### IMU
 | IMU    | RPi      |
 | ------ |:----------:| 
-| SCL    | SCL ( GPIO 0; P1-3)  |
-| SDA    | SDA (GPIO 1; P1-5) |
+| SCL    | SCL ( GPIO 0; P1-5)  |
+| SDA    | SDA (GPIO 1; P1-3) |
 | GND    | GND (P1-6) |
 | VIN    | 3.3V (P1-1) |
 
@@ -43,7 +43,9 @@
 <a name="circuit" href="http://bit.ly/1OeJ59B" title="RPi pinouts">
   ![RPi pinouts](http://bit.ly/1OeJ59B)
 </a>
-SCL and SDA are inverted
+
+SCL and SDA are inverted (see table)
+
 Click on each of them for full size; does not open in a new tab be warned
 
 <!-- 
