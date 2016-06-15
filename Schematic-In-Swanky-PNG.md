@@ -43,7 +43,7 @@
 <a name="circuit" href="http://bit.ly/1OeJ59B" title="RPi pinouts">
   ![RPi pinouts](http://bit.ly/1OeJ59B)
 </a>
-
+SCL and SDA are inverted
 Click on each of them for full size; does not open in a new tab be warned
 
 <!-- 
