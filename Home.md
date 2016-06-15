@@ -4,4 +4,5 @@ See:
 
 Setting things up newly:
 - [Burn the Raspbian-ROS image](Burning-an-SD-image-with-Raspbian-ROS) to install a working image on your Raspberry Pi.
+- [Setup your own laptop](setup-personal-laptop)
 - [Checklists](Checklists) for boat assembly
