@@ -47,7 +47,7 @@
 SCL and SDA are inverted (see table)
 
 ### Full Raspi GPIO pins
-<s name="gpioraspi" href="http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png" title="RPi all pin">
+<a name="gpioraspi" href="http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png" title="RPi all pin">
 ![RPi pinouts](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png)
 </a>
 
