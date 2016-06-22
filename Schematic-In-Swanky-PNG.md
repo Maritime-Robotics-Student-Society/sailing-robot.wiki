@@ -1,4 +1,9 @@
-## Here be the schematic for the entire circuit, in a swaggy PNG.
+## Pinouts (for multiplexer)
+| Device                              | Multiplexer |
+| ------                              |:------:     |
+|RC Receiver channel 5 OR RPi/Arduino | SEL         |
+| Winch servo                         | OUT3        |
+| Rudder servo                        | OUT1        |
 
 ## Pinouts (to RPi)
 ### IMU
@@ -31,6 +36,10 @@
 | Wind Direction Input (Red) | A0         |
 
 ## Pinouts
+### For the Multiplexer
+<a name="multiplexer" href="http://bit.ly/28Ov3cQ" title="Multiplexer pinouts">
+  ![Multiplexer pinouts](http://bit.ly/28Ov3cQ)
+</a>
 ### For the Servos
 <a name="circuit" href="http://bit.ly/24ATzlm" title="Servos pinouts">
   ![Sensors pinouts](http://bit.ly/24ATzlm)
