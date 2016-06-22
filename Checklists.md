@@ -12,3 +12,11 @@
 * Connect Wind direction sensor, test
 * Connect IMU, test compass
 * Connect GPS, test fix
+
+
+# Water test check:
+* Charge batteries !!!
+* Bring water for operators 
+* Keep the same name for rosbag files
+* Bring a tool box
+* Bring a print version of this wiki (especially for wiring)
