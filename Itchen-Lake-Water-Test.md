@@ -1,3 +1,5 @@
+The checklist for this test can be found [here](Itchen Lake Water Test Checklist)
+
 |   #    |   Lat     |   Long    |
 | ------ |  ------   |  ------   |
 |   1    | 50.934525 | -1.376051 |
