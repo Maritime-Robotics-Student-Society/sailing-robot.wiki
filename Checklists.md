@@ -21,3 +21,5 @@
 * Bring a tool box
 * Bring a print version of this wiki (especially for wiring)
 * Make sure we have a 2 colors boat
+
+[Itchen Lake Water Test Checklist](Here's the checklist)
