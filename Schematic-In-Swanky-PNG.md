@@ -1,4 +1,4 @@
-[MX Draft](http://bit.ly/28UI8QG)
+![MX Draft](http://bit.ly/28UI8QG)
 
 
 ## Pinouts (for multiplexer)
