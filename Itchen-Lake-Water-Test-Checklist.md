@@ -1,5 +1,7 @@
 # Packing list for water test
 
+The coordinates for this test can be found [here.](Itchen Lake Water Test) Anyway, the checklist is right below:
+
 ### Personal
 - Something to drink
 - Sun protection
@@ -24,4 +26,4 @@
   - Wind sensors (speed & direction)
   - Raspberry PI
 
-(extra note: keep the same name for rosbag files)
+(Extra note: keep the same name for rosbag files)
