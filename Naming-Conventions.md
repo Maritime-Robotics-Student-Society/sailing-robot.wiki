@@ -20,6 +20,8 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 * [tack_sail](#tack_sail)
 * [rudder_control](#rudder_control)
 * [tack_rudder](#tack_rudder)
+* [/distance_to_waypoint](#distance_to_waypoint)
+* [/heading_to_waypoint](#heading_to_waypoint)
 
 
 
@@ -116,6 +118,17 @@ In degrees, giving the angle at which the rudder should be for achieving the cur
 ##### `tack_rudder` (OVERWRITES: rudder_control)
 Data type: [Float32]
 In degrees, giving the rudder angle for completing a tack manoeuvre
+
+##### `distance_to_waypoint`
+
+Data type: [Float32]
+In metres, the cartesian distance between the boat's GPS location and the active waypoint. Only published while the current task is sailing to a waypoint.
+
+
+##### `heading_to_waypoint`
+
+Data type: [Float32]
+The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
 
 ## Parameters
 The parameters are defined in yaml files in the src/highlevel_control/launch/parameters folder.
