@@ -9,8 +9,10 @@
 * Power supply to servo motors
 * Test rudder, sail servo (use rostopic pub /topic_name std_msgs/Int16 $value)
 * Connect Wind speed sensor, test
-* Connect Wind direction sensor, test
-* Connect IMU, test compass
+* Connect Wind direction sensor
+* Connect IMU
+* Calibrate wind direction and compass by running `utilities/run_calibration.sh` with roscore running.
+* Test compass and wind direction
 * Connect GPS, test fix
 
 
