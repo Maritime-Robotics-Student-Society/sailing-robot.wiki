@@ -1,12 +1,11 @@
-![MX Draft](http://bit.ly/28UI8QG)
-
-
+<!--
 ## Pinouts (for multiplexer)
 | Device                              | Multiplexer |
 | ------                              |:------:     |
 |RC Receiver channel 5 OR RPi/Arduino | SEL         |
 | Winch servo                         | OUT3        |
 | Rudder servo                        | OUT1        |
+-->
 
 ## Pinouts (to RPi)
 ### IMU
@@ -40,8 +39,8 @@
 
 ## Pinouts
 ### For the Multiplexer
-<a name="multiplexer" href="http://bit.ly/28Ov3cQ" title="Multiplexer pinouts">
-  ![Multiplexer pinouts](http://bit.ly/28Ov3cQ)
+<a name="multiplexer" href="http://bit.ly/296ihZo" title="Multiplexer pinouts">
+  ![Multiplexer pinouts](http://bit.ly/296ihZo)
 </a>
 ### For the Servos
 <a name="circuit" href="http://bit.ly/24ATzlm" title="Servos pinouts">
