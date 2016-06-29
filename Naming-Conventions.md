@@ -63,7 +63,7 @@ Data type: `[Float32]`
 
 
 
-[figure](http://i.imgur.com/0W5tQSU.png)
+![figure](http://i.imgur.com/0W5tQSU.png)
 
 ##### `imu` 
 Data type: self defined msg
