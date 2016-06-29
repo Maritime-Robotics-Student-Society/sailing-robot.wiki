@@ -62,8 +62,8 @@ Data type: `[Float32]`
    - angle 0 to 360 degrees, heading that the boat is currently trying to achieve; 0 degrees is North (see figure below)
 
 
-![figure](https://i.imgur.com/71DReuel.png)
-![figure](http://i.imgur.com/0W5tQSU.png)
+
+![figure](http://i.imgur.com/eyI639B.png)
 
 ##### `imu` 
 Data type: self defined msg
