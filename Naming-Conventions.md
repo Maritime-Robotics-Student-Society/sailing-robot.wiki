@@ -106,7 +106,7 @@ In degrees, giving the angle at which the sail should be, based on current headi
 
 ##### `sail_servo`
 Data type: [UInt16]
-In degrees, giving winch servo the control angle
+In degrees, giving maximum winch servo the control angle (0 to 90)
 
 ##### `tack_sail` (OVERWRITES: PoS_control)
 Data type: [Float32]
