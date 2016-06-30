@@ -14,6 +14,7 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 * [velocity](#velocity)
 * [current_wp](#current_wp)
 * [gps](#gps)
+* [gps_satellites](#gps_satellites)
 * [position](#position)
 * [position_error](#position_error)
 * [PoS_control](#PoS_control)
@@ -91,44 +92,47 @@ Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navs
 Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navsat_driver)
     - rough position from the gps
 
+##### `gps_satellites`
+Data type: `[Int16]`
+    - Number of satellites detected by the GPS
+
+
 ##### `position` 
 Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navsat_driver)
     - estimate of the position based on imu and gps
 
 
 ##### `position_error`
-Data type: [Float32]
-In meters, giving the absolute error in global position. 
+Data type: `[Float32]`
+     - In meters, giving the absolute error in global position. 
 
 ##### `PoS_control`
-Data type: [Float32]
-In degrees, giving the angle at which the sail should be, based on current heading and wind speed (see figure above)
+Data type: `[Float32]`
+     - In degrees, giving the angle at which the sail should be, based on current heading and wind speed (see figure above)
 
 ##### `sail_servo`
-Data type: [UInt16]
+Data type: `[UInt16]`
 In degrees, giving maximum winch servo the control angle (0 to 90)
 
 ##### `tack_sail` (OVERWRITES: PoS_control)
-Data type: [Float32]
+Data type: `[Float32]`
 In degrees, giving the angle at which the sail should be for completing a tack
 
 ##### `rudder_control`
-Data type: [Int16]
+Data type: `[Int16]`
 In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
 
 ##### `tack_rudder` (OVERWRITES: rudder_control)
-Data type: [Float32]
+Data type: `[Float32]`
 In degrees, giving the rudder angle for completing a tack manoeuvre
 
 ##### `distance_to_waypoint`
-
-Data type: [Float32]
+Data type: `[Float32]`
 In metres, the cartesian distance between the boat's GPS location and the active waypoint. Only published while the current task is sailing to a waypoint.
 
 
 ##### `heading_to_waypoint`
-
-Data type: [Float32]
+Data type: `[Float32]`
 The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
 
 ## Parameters
