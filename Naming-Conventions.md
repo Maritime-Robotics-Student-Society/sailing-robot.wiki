@@ -86,54 +86,54 @@ Data type: self defined msg
 
 ##### `current_wp`
 Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navsat_driver)
-    - next point the path planning wants the boat to head to
+   - next point the path planning wants the boat to head to
 
 ##### `gps` 
 Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navsat_driver)
-    - rough position from the gps
+   - rough position from the gps
 
 ##### `gps_satellites`
 Data type: `[Int16]`
-    - Number of satellites detected by the GPS
+   - Number of satellites detected by the GPS
 
 
 ##### `position` 
 Data type: nmea NavSatFix: [sensor_msgs/NavSatFix](http://wiki.ros.org/nmea_navsat_driver)
-    - estimate of the position based on imu and gps
+   - estimate of the position based on imu and gps
 
 
 ##### `position_error`
 Data type: `[Float32]`
-     - In meters, giving the absolute error in global position. 
+   - In meters, giving the absolute error in global position. 
 
 ##### `PoS_control`
 Data type: `[Float32]`
-     - In degrees, giving the angle at which the sail should be, based on current heading and wind speed (see figure above)
+   - In degrees, giving the angle at which the sail should be, based on current heading and wind speed (see figure above)
 
 ##### `sail_servo`
 Data type: `[UInt16]`
-In degrees, giving maximum winch servo the control angle (0 to 90)
+    - In degrees, giving maximum winch servo the control angle (0 to 90)
 
 ##### `tack_sail` (OVERWRITES: PoS_control)
 Data type: `[Float32]`
-In degrees, giving the angle at which the sail should be for completing a tack
+    - In degrees, giving the angle at which the sail should be for completing a tack
 
 ##### `rudder_control`
 Data type: `[Int16]`
-In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
+    - In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
 
 ##### `tack_rudder` (OVERWRITES: rudder_control)
 Data type: `[Float32]`
-In degrees, giving the rudder angle for completing a tack manoeuvre
+    - In degrees, giving the rudder angle for completing a tack manoeuvre
 
 ##### `distance_to_waypoint`
 Data type: `[Float32]`
-In metres, the cartesian distance between the boat's GPS location and the active waypoint. Only published while the current task is sailing to a waypoint.
+    - In metres, the cartesian distance between the boat's GPS location and the active waypoint. Only published while the current task is sailing to a waypoint.
 
 
 ##### `heading_to_waypoint`
 Data type: `[Float32]`
-The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
+    - The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
 
 ## Parameters
 The parameters are defined in yaml files in the src/highlevel_control/launch/parameters folder.
