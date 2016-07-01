@@ -21,8 +21,9 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 * [tack_sail](#tack_sail)
 * [rudder_control](#rudder_control)
 * [tack_rudder](#tack_rudder)
-* [/distance_to_waypoint](#distance_to_waypoint)
-* [/heading_to_waypoint](#heading_to_waypoint)
+* [distance_to_waypoint](#distance_to_waypoint)
+* [heading_to_waypoint](#heading_to_waypoint)
+* [led_blink](#led_blink)
 
 
 
@@ -134,6 +135,13 @@ Data type: `[Float32]`
 ##### `heading_to_waypoint`
 Data type: `[Float32]`
     - The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
+
+##### `led_blink`
+Data type: `[Int32]`
+    - rgb values given as an int with a shift of 300: 
+ * red= `255*300*300 + 0*300 + 0`
+ * green= `0*300*300 + 255*300 + 0`
+ * lilac= `200*300*300 + 162*300 + 200`
 
 ## Parameters
 The parameters are defined in yaml files in the src/highlevel_control/launch/parameters folder.
