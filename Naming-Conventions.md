@@ -113,11 +113,11 @@ Data type: `[Float32]`
 
 ##### `sail_servo`
 Data type: `[UInt16]`
-    - In degrees, giving maximum winch servo the control angle (0 to 90)
+   - In degrees, giving maximum winch servo the control angle (0 to 90)
 
 ##### `tack_sail` (OVERWRITES: PoS_control)
 Data type: `[Float32]`
-    - In degrees, giving the angle at which the sail should be for completing a tack
+   - In degrees, giving the angle at which the sail should be for completing a tack
 
 ##### `rudder_control`
 Data type: `[Int16]`
@@ -125,23 +125,28 @@ Data type: `[Int16]`
 
 ##### `tack_rudder` (OVERWRITES: rudder_control)
 Data type: `[Float32]`
-    - In degrees, giving the rudder angle for completing a tack manoeuvre
+   - In degrees, giving the rudder angle for completing a tack manoeuvre
 
 ##### `distance_to_waypoint`
 Data type: `[Float32]`
-    - In metres, the cartesian distance between the boat's GPS location and the active waypoint. Only published while the current task is sailing to a waypoint.
+   - In metres, the cartesian distance between the boat's GPS location and the active waypoint. Only published while the current task is sailing to a waypoint.
+
 
 
 ##### `heading_to_waypoint`
 Data type: `[Float32]`
-    - The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
+   - The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
 
 ##### `led_blink`
 Data type: `[Int32]`
-    - rgb values given as an int with a shift of 300: 
+   - rgb values given as an int with a shift of 300: 
  * red= `255*300*300 + 0*300 + 0`
  * green= `0*300*300 + 255*300 + 0`
  * lilac= `200*300*300 + 162*300 + 200`
+
+
+
+
 
 ## Parameters
 The parameters are defined in yaml files in the src/highlevel_control/launch/parameters folder.
