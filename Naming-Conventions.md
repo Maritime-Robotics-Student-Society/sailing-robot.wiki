@@ -44,7 +44,7 @@ Data type: `[Float32]`
 ##### `wind_direction_average` 
 Data type: `[Float32]`
    - angle 0 to 360 degrees, giving the average direction the wind is coming from, 0 degrees is North (see figure below)
-
+![Wind Direction](http://imgh.us/WindDirection.svg)
 
 ##### `wind_speed_apparent`
 Data type: `[Float64]`
