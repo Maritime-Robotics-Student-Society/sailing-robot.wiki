@@ -1,6 +1,11 @@
-We have `ssh` access to our RPi through WiFi connection. Default password is: `sailrobot`
+We have `ssh` access to our RPi through WiFi connection. Default password for both RPi is: `sailrobot`
+
+
 
 #Configuration notes
+##The Pi Hut dongle
+WiFi dongle supplied by thePihub is 'out of box' for RPi. 
+
 
 ##Edimax dongle type WiFi
 https://gist.github.com/eduardschaeli/4734786
