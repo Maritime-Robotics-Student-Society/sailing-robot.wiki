@@ -1,3 +1,17 @@
+## Table of Contents
+- [Pinouts \(to multiplexer\)](#user-content-pinouts-to-multiplexer)
+  - [RC](#user-content-rc)
+  - [AA Battery Pack](#user-content-aa-battery-pack)
+  - [Rudder Servo](#user-content-rudder-servo)
+  - [Sail Servo](#user-content-sail-servo)
+- [Pinouts \(to RPi\)](#user-content-pinouts-to-rpi)
+  - [IMU](#user-content-imu)
+  - [GPS](#user-content-gps)
+- [Pictures for Pinouts](#user-content-pictures-for-pinouts)
+  - [For the Multiplexer](#user-content-for-the-multiplexer)
+  - [For the RPi](#user-content-for-the-rpi)
+  - [Full RPi GPIO Pins](#user-content-full-rpi-gpio-pins)
+
 ## Pinouts (to multiplexer)
 ### RC
 | RC        | Multiplexer  |
@@ -14,14 +28,14 @@
 | 5V      | M3 - VM     |
 | GND     | M3 - GND    |
 
-### Sail servo
+### Sail Servo
 | Sail servo | Multiplexer   |
 |   ------   | :------:      |
 | VCC        | OUT3 - VM     |
 | GND        | OUT3 - GND    |
 | Output     | OUT3 - signal |
 
-### Rudder servo
+### Rudder Servo
 | Rudder servo | Multiplexer   |
 | ------       | ------        |
 | VCC          | OUT1 - VM     |
@@ -30,12 +44,12 @@
 
 ## Pinouts (to RPi)
 ### IMU
-| IMU    | RPi      |
-| ------ |:----------:| 
-| SCL    | SCL ( GPIO 0; P1-3)  |
-| SDA    | SDA (GPIO 1; P1-5) |
-| GND    | GND (P1-6) |
-| VIN    | 3.3V (P1-1) |
+| IMU    | RPi                  |
+| ------ |:----------:          |
+| SDA    | SDA (GPIO 2; P1-3)   |
+| SCL    | SCL ( GPIO 3; P1-5)  |
+| GND    | GND (P1-6)           |
+| VIN    | 3.3V (P1-1)          |
 
 ### GPS
 | GPS    | RPi      |
@@ -60,30 +74,21 @@
 | Wind Direction Input (Red) | A0         |
 -->
 
-## Pinouts
+## Pictures for Pinouts
 ### For the Multiplexer
-<a name="multiplexer" href="http://bit.ly/29KZeFU" title="Multiplexer pinouts">
-  ![Multiplexer pinouts](http://bit.ly/29KZeFU)
-</a>
+[![Multiplexer pinouts](http://bit.ly/29KZeFU)](http://bit.ly/29KZeFU "Multiplexer pinouts")
+
 <!-- Since the Arduinos aren't used anymore these are commented out
 ### For the Servos
-<a name="circuit" href="http://bit.ly/24ATzlm" title="Servos pinouts">
-  ![Sensors pinouts](http://bit.ly/24ATzlm)
-</a>
+[![Sensors pinouts](http://bit.ly/24ATzlm)](http://bit.ly/24ATzlm "Servos pinouts")
 ### For the Sensors
-<a name="circuit" href="http://bit.ly/1Yahic8" title="Sensors pinouts">
-  ![Sensors pinouts](http://bit.ly/1Yahic8)
-</a>
+[![Sensors pinouts](http://bit.ly/1Yahic8)](http://bit.ly/1Yahic8 "Sensors pinouts")
 -->
 ### For the RPi
-<a name="circuit" href="http://bit.ly/29X9Pfl" title="RPi pinouts">
-  ![RPi pinouts](http://bit.ly/29X9Pfl)
-</a>
+[![RPi pinouts](http://bit.ly/29Xg0zH)](http://bit.ly/29Xg0zH "RPi pinouts")
 
-### Full Raspi GPIO pins
-<a name="gpioraspi" href="http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png" title="RPi all pin">
-![RPi pinouts](http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png)
-</a>
+### Full RPi GPIO pins
+[![RPi pinouts](http://bit.ly/2aiTO0W)](http://bit.ly/2aiTO0W "RPi all pin")
 
 
 Click on each of them for full size; does not open in a new tab
