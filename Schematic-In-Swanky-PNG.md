@@ -1,18 +1,39 @@
-<!--
-## Pinouts (for multiplexer)
-| Device                              | Multiplexer |
-| ------                              |:------:     |
-|RC Receiver channel 5 OR RPi/Arduino | SEL         |
-| Winch servo                         | OUT3        |
-| Rudder servo                        | OUT1        |
--->
+## Pinouts (to multiplexer)
+### RC
+| RC        | Multiplexer  |
+| ------    |:------:      |
+| Ch 1      | S1 - signal  |
+| Ch 3      | S3 - signal  |
+| Ch 5      | SEL - signal |
+| VCC       | S4 - VS      |
+| GND       | S4 - GND     |
+
+### AA Battery Pack
+| Battery | Multiplexer |
+| ------  |:------:     |
+| 5V      | M3 - VM     |
+| GND     | M3 - GND    |
+
+### Sail servo
+| Sail servo | Multiplexer   |
+|   ------   | :------:      |
+| VCC        | OUT3 - VM     |
+| GND        | OUT3 - GND    |
+| Output     | OUT3 - signal |
+
+### Rudder servo
+| Rudder servo | Multiplexer   |
+| ------       | ------        |
+| VCC          | OUT1 - VM     |
+| GND          | OUT1 - GND    |
+| Output       | OUT1 - signal |
 
 ## Pinouts (to RPi)
 ### IMU
 | IMU    | RPi      |
 | ------ |:----------:| 
-| SCL    | SCL ( GPIO 0; P1-5)  |
-| SDA    | SDA (GPIO 1; P1-3) |
+| SCL    | SCL ( GPIO 0; P1-3)  |
+| SDA    | SDA (GPIO 1; P1-5) |
 | GND    | GND (P1-6) |
 | VIN    | 3.3V (P1-1) |
 
@@ -24,6 +45,7 @@
 | RX     | TX (GPIO 14; P1-8) |
 | TX     | RX (GPIO 15; P1-10) |
 
+<!-- Since the Arduinos aren't used anymore these are commented out
 ## Pinouts (to Arduinos)
 ### Servos
 | Servo                  | Uno 1      |
@@ -36,12 +58,14 @@
 | ------                     |:----------:|
 | Wind Speed Output (Green)  | P3         |
 | Wind Direction Input (Red) | A0         |
+-->
 
 ## Pinouts
 ### For the Multiplexer
-<a name="multiplexer" href="http://bit.ly/296ihZo" title="Multiplexer pinouts">
-  ![Multiplexer pinouts](http://bit.ly/296ihZo)
+<a name="multiplexer" href="http://bit.ly/29KZeFU" title="Multiplexer pinouts">
+  ![Multiplexer pinouts](http://bit.ly/29KZeFU)
 </a>
+<!-- Since the Arduinos aren't used anymore these are commented out
 ### For the Servos
 <a name="circuit" href="http://bit.ly/24ATzlm" title="Servos pinouts">
   ![Sensors pinouts](http://bit.ly/24ATzlm)
@@ -50,12 +74,11 @@
 <a name="circuit" href="http://bit.ly/1Yahic8" title="Sensors pinouts">
   ![Sensors pinouts](http://bit.ly/1Yahic8)
 </a>
+-->
 ### For the RPi
-<a name="circuit" href="http://bit.ly/1OeJ59B" title="RPi pinouts">
-  ![RPi pinouts](http://bit.ly/1OeJ59B)
+<a name="circuit" href="http://bit.ly/29X9Pfl" title="RPi pinouts">
+  ![RPi pinouts](http://bit.ly/29X9Pfl)
 </a>
-
-SCL and SDA are inverted (see table)
 
 ### Full Raspi GPIO pins
 <a name="gpioraspi" href="http://www.raspberrypi-spy.co.uk/wp-content/uploads/2012/06/Raspberry-Pi-GPIO-Layout-Model-B-Plus-rotated-2700x900.png" title="RPi all pin">
@@ -63,7 +86,7 @@ SCL and SDA are inverted (see table)
 </a>
 
 
-Click on each of them for full size; does not open in a new tab be warned
+Click on each of them for full size; does not open in a new tab
 
 <!-- 
 This is the second half of the 2nd draft, which originally continued from the tables above
