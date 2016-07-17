@@ -23,6 +23,7 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 * [tack_rudder](#tack_rudder)
 * [distance_to_waypoint](#distance_to_waypoint)
 * [heading_to_waypoint](#heading_to_waypoint)
+* [debug_sailsheet_normalized](#debug_sailsheet_normalized)
 * [led_blink](#led_blink)
 
 
@@ -136,6 +137,11 @@ Data type: `[Float32]`
 ##### `heading_to_waypoint`
 Data type: `[Float32]`
    - The heading from the boat's GPS location to the active waypoint. Only published while the current task is sailing to a waypoint.
+
+##### `debug_sailsheet_normalized`
+Data type: `[Float32]`
+   - The servo setting for the sail normalized between 0 and 1, 0 representing the sheet being fully in, 1 the sheet being fully out
+
 
 ##### `led_blink`
 Data type: `[Int32]`
