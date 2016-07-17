@@ -1,4 +1,4 @@
-To push to the Raspi without going through the internet, first ensure that you have ssh access to the wifi. To save retyping the password each time you connect, copy your SSH public key to it:
+To push to the Raspi without going through the internet, first ensure that you have ssh access to the Raspi. To save retyping the password each time you connect, copy your SSH public key to it:
 
     ssh-copy-id pi@192.168.42.1
 
