@@ -19,3 +19,14 @@ Then, in an SSH to the Raspi, run:
     git pull bareclone
 
 If necessary, use `git checkout` to change branches.
+
+## Setting up a new Raspi
+
+The Raspi we're currently using is already set up for this. If we switch, or have to rebuild from an image, these steps should allow the instructions above to work:
+
+    git clone https://github.com/Maritime-Robotics-Student-Society/sailing-robot.git
+    git clone --bare https://github.com/Maritime-Robotics-Student-Society/sailing-robot.git sailing-robot-bare
+
+    cd sailing-robot
+    git remote add bareclone ~/sailing-robot-bare
+
