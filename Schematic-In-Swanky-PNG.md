@@ -2,11 +2,14 @@
 - [Pinouts \(to multiplexer\)](#user-content-pinouts-to-multiplexer)
   - [RC](#user-content-rc)
   - [AA Battery Pack](#user-content-aa-battery-pack)
-  - [Rudder Servo](#user-content-rudder-servo)
   - [Sail Servo](#user-content-sail-servo)
+  - [Rudder Servo](#user-content-rudder-servo)
+  - [RPi](#user-content-rpi)
+  - [To Itself](#user-content-to-itself)
 - [Pinouts \(to RPi\)](#user-content-pinouts-to-rpi)
   - [IMU](#user-content-imu)
   - [GPS](#user-content-gps)
+  - [Multiplexer](#user-content-multiplexer)
 - [Pictures for Pinouts](#user-content-pictures-for-pinouts)
   - [For the Multiplexer](#user-content-for-the-multiplexer)
   - [For the RPi](#user-content-for-the-rpi)
@@ -25,22 +28,34 @@
 ### AA Battery Pack
 | Battery | Multiplexer |
 | ------  |:------:     |
-| 5V      | M3 - VM     |
-| GND     | M3 - GND    |
+| 5V      | M2 - VM     |
+| GND     | M2 - GND    |
 
 ### Sail Servo
 | Sail servo | Multiplexer   |
-|   ------   | :------:      |
+| ------     | ------        |
+| Output     | OUT3 - signal |
 | VCC        | OUT3 - VM     |
 | GND        | OUT3 - GND    |
-| Output     | OUT3 - signal |
 
 ### Rudder Servo
 | Rudder servo | Multiplexer   |
 | ------       | ------        |
+| Output       | OUT1 - signal |
 | VCC          | OUT1 - VM     |
 | GND          | OUT1 - GND    |
-| Output       | OUT1 - signal |
+
+### RPi
+| RPi           | Multiplexer  |
+| ------        | ------       |
+| GND; P1-9     | SEL - GND    |
+| GPIO13; P1-33 | M1 - signal  |
+| GPIO24; P2-18 | M3 - signal  |
+
+### To Itself
+| Multiplexer | Multiplexer |
+| ------      | ------      |
+| SEL - VM    | S2 - VS     |
 
 ## Pinouts (to RPi)
 ### IMU
@@ -52,12 +67,18 @@
 | VIN    | 3.3V (P1-1)          |
 
 ### GPS
-| GPS    | RPi      |
-| ------ |:----------:|
-| VCC    | 3.3V (P1-1) |
-| GND    | GND (P1-6) |
-| RX     | TX (GPIO 14; P1-8) |
+| GPS    | RPi                 |
+| ------ |:----------:         |
+| VCC    | 3.3V (P1-1)         |
+| GND    | GND (P1-6)          |
+| RX     | TX (GPIO 14; P1-8)  |
 | TX     | RX (GPIO 15; P1-10) |
+
+### Multiplexer
+| Multiplexer   | RPi           |
+| ------        | ------        |
+| SEL - GND     | GND; P1-9     |
+| M3 - signal   | GPIO24; P2-18 |
 
 <!-- Since the Arduinos aren't used anymore these are commented out
 ## Pinouts (to Arduinos)
@@ -76,7 +97,13 @@
 
 ## Pictures for Pinouts
 ### For the Multiplexer
-[![Multiplexer pinouts](http://bit.ly/29KZeFU)](http://bit.ly/29KZeFU "Multiplexer pinouts")
+[![Multiplexer pinouts](http://bit.ly/2a9GjUT)](http://bit.ly/2a9GjUT "Multiplexer pinouts")
+
+### For the RPi
+[![RPi pinouts](http://bit.ly/2a11O9f)](http://bit.ly/2a11O9f "RPi pinouts")
+
+### Full RPi GPIO pins
+[![RPi pinouts](http://bit.ly/2aiTO0W)](http://bit.ly/2aiTO0W "RPi all pin")
 
 <!-- Since the Arduinos aren't used anymore these are commented out
 ### For the Servos
@@ -84,13 +111,6 @@
 ### For the Sensors
 [![Sensors pinouts](http://bit.ly/1Yahic8)](http://bit.ly/1Yahic8 "Sensors pinouts")
 -->
-### For the RPi
-[![RPi pinouts](http://bit.ly/29Xg0zH)](http://bit.ly/29Xg0zH "RPi pinouts")
-
-### Full RPi GPIO pins
-[![RPi pinouts](http://bit.ly/2aiTO0W)](http://bit.ly/2aiTO0W "RPi all pin")
-
-
 Click on each of them for full size; does not open in a new tab
 
 <!-- 
