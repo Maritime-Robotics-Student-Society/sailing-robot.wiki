@@ -26,6 +26,11 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 * [debug_sailsheet_normalized](#debug_sailsheet_normalized)
 * [led_blink](#led_blink)
 
+##### `coordinate system`
+ 
+The coordinate system of the boat is z-axis down, y-axis point to star port.
+See the picture below:
+![Coordinate system](http://www.shipjournal.co/index.php/sst/article/viewFile/92/300/2798)
 
 
 
