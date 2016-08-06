@@ -17,10 +17,10 @@ I think.
 So the currents that each use are:
 
 <table id="currentTable">
-  <th>
-    <td> Component </td>
-    <td> Current Usage/mA </td>
-  </th>
+  <tr>
+    <th> Component </th>
+    <th> Current Usage/mA </th>
+  </tr>
   <tr>
     <td> Uno(each) </td>
     <td> 50 </td>
