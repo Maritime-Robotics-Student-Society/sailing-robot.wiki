@@ -24,6 +24,7 @@ An overview of the nodes and topics is in our repository: [Node Overview](https:
 * [distance_to_waypoint](#distance_to_waypoint)
 * [heading_to_waypoint](#heading_to_waypoint)
 * [debug_sailsheet_normalized](#debug_sailsheet_normalized)
+* [camera_detection](#camera_detection)
 * [led_blink](#led_blink)
 
 ##### `coordinate system`
@@ -146,6 +147,10 @@ Data type: `[Float32]`
 ##### `debug_sailsheet_normalized`
 Data type: `[Float32]`
    - The servo setting for the sail normalized between 0 and 1, 0 representing the sheet being fully in, 1 the sheet being fully out
+
+##### ` camera_detection`
+Data type: `[String]`
+   - publish `nothing` when nothing is detected, and `detected` when something is detected
 
 
 ##### `led_blink`
