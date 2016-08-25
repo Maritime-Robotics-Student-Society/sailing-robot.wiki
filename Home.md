@@ -1,7 +1,7 @@
 Documentation:
 - [Naming conventions](Naming-conventions) for descriptions of topics and parameters.
 - [Utility scripts](Utility-scripts): how to use our scripts in the `utilities` folder (analysis, calibration ...)
-- [Rviz](Rviz:-2D-plot-of-our-boat): how to set up rviz to plot the boat position live, via rosbags or with the simulator
+- [Rviz](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Rviz:-2D-plot-of-our-boat): how to set up rviz to plot the boat position live, via rosbags or with the simulator
 - [Share wifi connection](Share-wifi-connection): method to share the wifi when using the wifi extender 
 
 Setting things up newly:
