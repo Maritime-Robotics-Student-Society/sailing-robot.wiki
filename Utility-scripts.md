@@ -1,5 +1,5 @@
 # Calibration: utilities/run_calibration.sh
-To calibrate the compass and the wind direction sensor you only need to run `./run_calibration.sh` and follow the indication on the screen.
+To calibrate the compass and the wind direction sensor you only need to run `./run_calibration.sh` **while roscore is running** and follow the indications on the screen.
 
 # Area scanning: utilities/waypoint_generator_area_scanning.py
 You need a waypoint parameter file with the following points:
