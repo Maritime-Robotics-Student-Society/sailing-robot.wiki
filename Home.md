@@ -6,6 +6,7 @@ Documentation:
 
 Lists:
 - [Packing list](Packing-list)
+- [Setup list](Setup-list)
 
 Basic 'how to':
 - [Some brief introduction on Linux](Some-brief-introduction-on-Linux-and-Git)
