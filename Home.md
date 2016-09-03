@@ -8,6 +8,9 @@ Lists:
 - [Packing list](Packing-list)
 - [Setup list](Setup-list)
 
+
+
+#### Less useful pages (or old ones):
 Basic 'how to':
 - [Some brief introduction on Linux](Some-brief-introduction-on-Linux-and-Git)
 - [Using the repository](Using-the-repository) to get started with the code.
