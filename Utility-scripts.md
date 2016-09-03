@@ -24,8 +24,24 @@ This script needs the same parameter file as the waypoint generator script (with
 _The parameter file used can be either the 'source' file (the one used in argument for the waypoint generator script) or the output of the waypoint generator script_
 
 # Station keeping analysis: utilities/analyse_station_keeping
-This script analyse gps log file to compute the score for the station keeping challenge. The path to the gps log file as well as the coordinates of the buoy need to be set as variables at the beginning of the script.
+This script analyses gps log file to compute the score for the station keeping challenge. The path to the gps log file as well as the coordinates of the buoy need to be set as variables at the beginning of the script.
 
+# Set date and time: utilities/setclock
+
+This should be run each time we power up the raspi, so that we can find the
+diagnostic logs later. It will prompt you for the current date, then use the
+GPS receiver to get the time (UTC), and finally set the raspi's system clock.
+
+
+# Find servo limits: utilities/servo_key.py
+
+Interactively manipulate a servo to find PWM limits. Key bindings:
+
+- Left/Right: step pulse down/up
+- Down/Up: set pulse to min/max (1000/2000)
+- Home: set pulse to mid value (1500)
+
+*Should only be needed if the physical boat configuration changes*
 
 ***
 
