@@ -1,7 +1,9 @@
-# Calibration: utilities/run_calibration.sh
+# Calibration
+### utilities/run_calibration.sh
 To calibrate the compass and the wind direction sensor you only need to run `./run_calibration.sh` **while roscore is running** and follow the indications on the screen.
 
-# Area scanning: utilities/waypoint_generator_area_scanning.py
+# Area scanning
+### Waypoint generation: utilities/waypoint_generator_area_scanning.py
 You need a waypoint parameter file with the following points:
 
 ![Area scanning wp](http://pix.toile-libre.org/upload/original/1472146433.png)
@@ -14,7 +16,7 @@ And it will create a new parameter file called `previous_name_auto_gen.yaml` tha
 
 _Note that the points C and D are not mandatory, and can be set to dummy values before the competition (their coordinates can be deduced from A and B)_
 
-# Area scanning analysis: utilities/analyse_area_scanning
+### Analysis: utilities/analyse_area_scanning
 This script needs the same parameter file as the waypoint generator script (with A and B), and the gps log file.
 
 ```
@@ -23,10 +25,12 @@ This script needs the same parameter file as the waypoint generator script (with
 
 _The parameter file used can be either the 'source' file (the one used in argument for the waypoint generator script) or the output of the waypoint generator script_
 
-# Station keeping analysis: utilities/analyse_station_keeping
+# Station keeping
+### Analysis: utilities/analyse_station_keeping
 This script analyses gps log file to compute the score for the station keeping challenge. The path to the gps log file as well as the coordinates of the buoy need to be set as variables at the beginning of the script.
 
-# Obstacle avoidance: utilities/waypoint_generator_obstacle_avoidance.py
+# Obstacle avoidance
+### waypoint generation: utilities/waypoint_generator_obstacle_avoidance.py
 First you need a waypoint parameter file with wp1~4 defined as follow:
 ![Obstacle detection image](http://pix.toile-libre.org/upload/original/1472932308.png)
 
@@ -36,14 +40,16 @@ Then you can just run the script with the parameter file in argument:
 ```
 It will create a new parameter file to be used for the challenge.
 
-# Set date and time: utilities/setclock
+# Set date and time
+### utilities/setclock
 
 This should be run each time we power up the raspi, so that we can find the
 diagnostic logs later. It will prompt you for the current date, then use the
 GPS receiver to get the time (UTC), and finally set the raspi's system clock.
 
 
-# Find servo limits: utilities/servo_key.py
+# Find servo limits
+### utilities/servo_key.py
 
 Interactively manipulate a servo to find PWM limits. Key bindings:
 
