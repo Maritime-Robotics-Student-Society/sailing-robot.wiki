@@ -4,6 +4,10 @@ Documentation:
 - [Rviz](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Rviz:-2D-plot-of-our-boat): how to set up rviz to plot the boat position live, via rosbags or with the simulator
 - [Share wifi connection](Share-wifi-connection): method to share the wifi when using the wifi extender 
 
+Lists:
+- [Packing list](Packing-list)
+- [Setup list](Setup-list)
+
 Basic 'how to':
 - [Some brief introduction on Linux](Some-brief-introduction-on-Linux-and-Git)
 - [Using the repository](Using-the-repository) to get started with the code.
