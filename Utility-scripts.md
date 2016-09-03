@@ -62,7 +62,8 @@ Interactively manipulate a servo to find PWM limits. Key bindings:
 ***
 
 
-# Round buoy: utilities/waypoint_generator_round_buoy.py
+# Round buoy
+### Waypoint generation: utilities/waypoint_generator_round_buoy.py
 This script can be used to generate waypoints around a buoy for the boat to round it. 
 The radius at which the waypoint will be from the buoy and the orientation of the path can be set at the beginning of the file. The file only needs as an argument a parameter file with the proper waypoint and will create a new parameter file with the generated waypoints.
 ```
