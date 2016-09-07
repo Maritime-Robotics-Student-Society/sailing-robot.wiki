@@ -16,7 +16,7 @@ When you've made some changes on your laptop, commit them. Then, on your laptop,
 
 Then, in an SSH to the Raspi, run:
 
-    git pull bareclone
+    git pull bareclone master
 
 If necessary, use `git checkout` to change branches.
 
