@@ -1,5 +1,5 @@
 The robot knows what to do via a sequence of *tasks*. Each task can calculate
-what the boat should do given the current status, as well as whether the task
+what the boat should do given the current status, and whether the task
 is complete. When a task says it is complete, the next task is started. If the
 boat completes the last task, it will go back to the first one.
 
@@ -54,9 +54,8 @@ The mapping from task names for parameter files to task classes is in
 
 The ROS node `tasks` runs tasks based on the parameters set.
 
-The tasks framework and task classes doesn't rely on ROS, so it can be tested
-without a full ROS install. However, there is some machinery for extra
-functionality within ROS:
+The tasks framework and task classes don't rely on ROS, so they can be tested
+without ROS installed. However, there is some integration with ROS features:
 
 A task may call `self.log(level, msg)`, e.g. `self.log('warning', 'Here be monsters')`.
 Outside ROS, the message is printed to stderr; within ROS it will use the
