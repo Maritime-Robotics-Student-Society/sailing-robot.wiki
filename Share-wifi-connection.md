@@ -7,3 +7,5 @@ then the command is the following one:
 ``` sudo create_ap pc_wifi extender_wifi wifi_SSID password ```
 
 pc_wifi is the device interface (`wlan0` for example), and extender_wifi is the extender one (`wlan1` for example).
+
+To identify name of device interface plug out WiFi extender and use `iwconfig` and see which interface disappeared.
