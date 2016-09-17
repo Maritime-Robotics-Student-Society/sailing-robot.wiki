@@ -18,4 +18,5 @@ This wiki page includes documents on software and electronics. Hardware and boat
 
 ## Contribute to our project
 
-Join our conversion 
+Join our conversion with GitHub [issue](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/issues)
+
