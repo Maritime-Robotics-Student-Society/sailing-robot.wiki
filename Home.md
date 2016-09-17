@@ -17,18 +17,17 @@ This wiki page includes documents on software and electronics. Hardware and boat
 
 For issues related to our code, fire us an [issue](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/issues).
 
+## Awards
+
+**1 st place** World Robotics Sailing Competition 2016 *micro-sailing boat class*
 
 ## Resources
 [Lester Gilbert's Radio Sailing](http://www.onemetre.net):
 The encyclopaedia of one meter class sailing boat.  
 
-[World Robotics Sailing Competition](http://www.roboticsailing.org/)
-World 
-
-## Awards
-
-**1 st place** World Robotics Sailing Competition 2016 *micro-sailing boat class*
+[World Robotics Sailing Competition](http://www.roboticsailing.org/):
+Official website of sailing robot competition.
 
 
 
-Buy us coffee, GPS, IMU...
+[![Buy](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TUL52K7SWV2GL) us coffee, GPS, IMU...
