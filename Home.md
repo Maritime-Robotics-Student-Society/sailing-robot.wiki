@@ -12,6 +12,9 @@ This wiki page includes documents on software and electronics. Hardware and boat
 ## Resources
 
 
+## Awards
+
+**1 st place** World Robotics Sailing Competition 2016
 
 ## Contribute to our project
 
