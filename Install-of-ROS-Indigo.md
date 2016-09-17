@@ -1,3 +1,5 @@
+Before installation, please make sure you have right version of Ubuntu on your computer, either [VM](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Virtual-Machine-for-Windows-Mac-users) or [native](http://releases.ubuntu.com/14.04/). This tutorial is for user with fresh installed Ubuntu, if you are using virtual machine with Ubuntu and ROS preinstalled you can skip this part.
+
 ROS Indigo Igloo is the previous long-term support release, is available for Ubuntu Trusty (14.04) and many other platforms. This tutorial follows official ROS Indigo install [instructions](http://wiki.ros.org/indigo/Installation).
 
 ###Setup your `sources.list`
