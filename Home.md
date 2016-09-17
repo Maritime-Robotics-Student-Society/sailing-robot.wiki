@@ -14,7 +14,7 @@ This wiki page includes documents on software and electronics. Hardware and boat
 
 ## Awards
 
-**1 st place** World Robotics Sailing Competition 2016
+**1 st place** World Robotics Sailing Competition 2016 *micro-sailing boat class*
 
 ## Contribute to our project
 
