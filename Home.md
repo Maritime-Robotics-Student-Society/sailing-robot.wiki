@@ -12,15 +12,21 @@ When you are happy with your code, you can test those code with [real hardware](
 
 This wiki page includes documents on software and electronics. Hardware and boat construction guidance is available on [Hackaday](https://hackaday.io/project/13096-southampton-sailing-robot).
 
+
+## Feedback and trouble shooting 
+
+For issues related to our code, fire us an [issue](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/issues).
+
+
 ## Resources
+[Lester Gilbert's Radio Sailing](http://www.onemetre.net)
+[World Robotics Sailing Competition](http://www.roboticsailing.org/)
 
 
 ## Awards
 
 **1 st place** World Robotics Sailing Competition 2016 *micro-sailing boat class*
 
-## Contribute to our project
 
-Join our conversion on [issue](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/issues) page.
 
 Buy us coffee, GPS, IMU...
