@@ -9,6 +9,7 @@
 * Hardware system
 
  * Hardware configuration
+ * [Wiring of Hardware](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Schematic-diagram)
  * [SD image of Raspberry Pi](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/SD-image-with-Raspbian-ROS)
 
 * Software system
@@ -17,5 +18,13 @@
 
 * Sail preparation 
  * [Setup on Raspberry Pi](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Pre-sail-Raspi-setup)
+ * [Update latest software](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Git-Push-on-Raspberry-(offline-Git))
  * [Create basestation](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Share-wifi-connection)
+ * [Join ROS network](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Join-ROS-network)
  * [Checklist](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Checklists) 
+ 
+* Miscellaneous 
+ * Waypoints
+  * [Itchen lake](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Itchen-Lake-Water-Test)
+  * [Viana do Castelo](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Viana-do-Castelo-Coordinates)
+  * []
