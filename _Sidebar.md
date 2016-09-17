@@ -21,6 +21,7 @@
  * [Update latest software](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Git-Push-on-Raspberry-(offline-Git))
  * [Create basestation](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Share-wifi-connection)
  * [Join ROS network](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Join-ROS-network)
+ * [Calibration and task generation](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Utility-scripts)
  * [Checklist](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Checklists) 
  
 * Miscellaneous
