@@ -28,6 +28,5 @@ The encyclopaedia of one meter class sailing boat.
 [World Robotics Sailing Competition](http://www.roboticsailing.org/):
 Official website of sailing robot competition.
 
-
-
+## Support our project
 [![Buy](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TUL52K7SWV2GL) us coffee, GPS, IMU...
