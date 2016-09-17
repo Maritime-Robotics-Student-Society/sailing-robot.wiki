@@ -23,8 +23,9 @@
  * [Join ROS network](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Join-ROS-network)
  * [Checklist](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Checklists) 
  
-* Miscellaneous 
- * Waypoints
+* Miscellaneous
+ 
+ *Waypoints*
   * [Itchen lake](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Itchen-Lake-Water-Test)
   * [Viana do Castelo](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Viana-do-Castelo-Coordinates)
-  * []
+  * [Eastleigh lake](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Eastleigh%20Lake%20water%20test)
