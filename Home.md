@@ -1,3 +1,5 @@
+
+![Imgur](http://i.imgur.com/71942qv.jpg)
 Documentation:
 - [Naming conventions](Naming-conventions) for descriptions of topics and parameters.
 - [Utility scripts](Utility-scripts): how to use our scripts in the `utilities` folder (analysis, calibration ...)
