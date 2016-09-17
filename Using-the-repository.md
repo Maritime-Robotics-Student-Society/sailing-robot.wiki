@@ -1,6 +1,6 @@
 First, get [ROS](http://www.ros.org/) set up. The easiest way to do this is with the [virtual machine](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Virtual-Machine-for-Windows-Mac-users).
 
-Now, clone the repository. If you're not familiar with git, you'll want to read up on that soon, but for now, you can run this command in a terminal:
+Now, clone the repository. If you're not familiar with git, you'll want to read [guide](https://guides.github.com/introduction/flow/) soon, but for now, you can run this command in a terminal:
 
     git clone https://github.com/Maritime-Robotics-Student-Society/sailing-robot.git
 
