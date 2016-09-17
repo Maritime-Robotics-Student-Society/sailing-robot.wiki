@@ -8,7 +8,7 @@ This wiki page includes documents on software and electronics. Hardware and boat
 
 You can try our code in [simulator](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Rviz:-2D-plot-of-our-boat) with your own computer. 
  
-When you are happy with your code, you can test those code with real hardware(https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Electronic-hardware-list). 
+When you are happy with your code, you can test those code with [real hardware](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Electronic-hardware-list). 
 
 
 ## Resources
