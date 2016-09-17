@@ -8,7 +8,7 @@
 
 * Hardware system
 
- * Hardware configuration
+ * [Electronic components](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Electronic-hardware-list)
  * [Wiring of Hardware](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Schematic-diagram)
  * [SD image of Raspberry Pi](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/SD-image-with-Raspbian-ROS)
 
