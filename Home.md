@@ -19,9 +19,11 @@ For issues related to our code, fire us an [issue](https://github.com/Maritime-R
 
 
 ## Resources
-[Lester Gilbert's Radio Sailing](http://www.onemetre.net)
-[World Robotics Sailing Competition](http://www.roboticsailing.org/)
+[Lester Gilbert's Radio Sailing](http://www.onemetre.net):
+The encyclopaedia of one meter class sailing boat.  
 
+[World Robotics Sailing Competition](http://www.roboticsailing.org/)
+World 
 
 ## Awards
 
