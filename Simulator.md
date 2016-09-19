@@ -18,5 +18,7 @@ _Note that the initial position is defined based on the first waypoint in the wa
 ## Other use of the simulator
 An example of a multiboat simulation is present in the launch folder, this can be useful to test the effect of a parameter/algorithm on the boat. You can specified two different simulator parameter files, default parameter files etc.
 
+Because the simulator is divided in nodes one can simulate some nodes and use real hardware for others (the most obvious one being the wind sensor).
+
 ## Limitations of the simulator
-One should not rely on the simulator entirely because a lot of external variable are not taken into account, no heeling is simulated, the velocity of the boat only depends on the wind (and not on previous state of the boat), the sail settings are not used (!), the simulated boat can't get full of water and thus sink etc.
+One should not rely on the simulator entirely because a lot of external variables are not considered: no heeling is simulated, the velocity of the boat only depends on the wind (and not on previous state of the boat), the sail settings are not used (!), no proper analysis of the boat behaviour was used to program the simulator, the simulated boat can't get full of water and thus sink etc.
