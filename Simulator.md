@@ -11,7 +11,7 @@ _Note that the initial position is defined based on the first waypoint in the wa
 ## How to use the simulator:
 - check if you have correctly set all the parameters you need for your simulation in parameter file (usually in `launch/parameters/simulator.yaml`)
 - check if you have a proper waypoint parameter file for your simulation (usually `launch/parameters/XXX_waypoins.yaml`)
-- check of you have a launch file with all the required nodes and the right parameter file loaded, an example called `simulator.launch` is in the launch folder.
+- check if you have a launch file with all the required nodes and the right parameter files loaded, an example called `simulator.launch` is in the launch folder.
 - You can start the simulation with roslaunch: `roslaunch sailing_robot simulator.launch`
 - If you want to monitor what the boat is doing you can use the dashboard and/or [rviz](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Rviz:-2D-plot-of-our-boat)
 
