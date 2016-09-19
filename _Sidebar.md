@@ -15,6 +15,7 @@
 * Software system
  * [Naming Conventions](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Naming-conventions)
  * [Tasks framework](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Tasks-framework)
+ * [Simulator](Simulator)
 
 * Sail preparation 
  * [Setup on Raspberry Pi](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Pre-sail-Raspi-setup)
