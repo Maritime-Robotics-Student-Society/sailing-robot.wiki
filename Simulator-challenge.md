@@ -19,7 +19,7 @@ At the beginning of the file you load parameter files, and then launch some node
 To run the simulation, or in general to run the code on the boat you have to use the following command:
 
 ```
-roslaunch path to_the_launch_file.launch
+roslaunch path_to_the_launch_file.launch
 ```
 
 And you can terminate it via ctrl+c
