@@ -6,7 +6,7 @@ So ROS, ROS is a complete system that is used to program the boat, all the code 
 ROS works with nodes, a node is a python script that can interact with other nodes via messages, it can publish or subscribe to messages.
 You can see our nodes in the folder `sailing-robot/src/sailing_robot/scripts` (open some of the files here if you want to see how they are done, it is quite straight forward).
 
-Today you are going to use the simulator, if you want to know a bit more how it was design you should read our wiki: https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Simulator
+Today you are going to use the simulator, if you want to know a bit more how it was design you should read our [wiki page about the simulator](Simulator).
 
 So you have nodes, now you want to run these nodes (otherwise they are not really useful). To do so you have what is called launch files.
 
