@@ -6,6 +6,7 @@
  * [Learning ROS](Learning-ROS)
  * [Run simulator](Simulator)
  * [Monitor the boat position](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Rviz:-2D-plot-of-our-boat)
+ * [Simulator Challenge](Simulator-challenge)
 
 * Hardware system
 
