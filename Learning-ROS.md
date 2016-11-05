@@ -1,2 +1,2 @@
-Finish beginner level (tutorial)[http://wiki.ros.org/ROS/Tutorials].
+Finish beginner level [tutorial](http://wiki.ros.org/ROS/Tutorials).
 
