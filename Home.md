@@ -6,7 +6,7 @@ We are a group of University of Southampton students designing and building open
 
 ## Getting Start 
 
-You can try our code in [simulator](Simulator) with your own computer. 
+You can try our code in [simulator](Simulator) with your own computer (if you have never used ROS before you can learn some of its basics capabilities with the [simulator challenge](Simulator-challenge)).
  
 When you are happy with your code, you can test those code with [real hardware](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Electronic-hardware-list). 
 
