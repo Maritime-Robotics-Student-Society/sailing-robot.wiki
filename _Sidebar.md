@@ -27,6 +27,11 @@
  * [Calibration and task generation](Utility-scripts)
  * [Checklist](Checklists) 
  
+
+* Development guide
+ * Software development
+ * Hardware development
+ 
 * Miscellaneous
  
  *Waypoints*
