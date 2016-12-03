@@ -34,7 +34,7 @@ When run in your computer, this will open another bash terminal on the container
 
 `ssh 172.17.0.2 -l pi -X`
 
-This will ssh into the container with X-forwarding.  Again the container needs to be already running, you also ned to have started the ssh server by running /home/pi/start-ssh-server within the container.
+This will ssh into the container with X-forwarding.  Again the container needs to be already running, you also need to have started the ssh server by running /home/pi/start-ssh-server within the container.
 
 The password is 'raspberry'.
 
