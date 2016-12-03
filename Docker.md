@@ -4,7 +4,7 @@ ROS and the other required software is now available in a docker image.  It has 
 
 # Getting Docker and the image
 
-The Docker application itself is available for Linux, MacOS 10.10.3 or higher and Windows 10 Pro, Enterprise and Education editions from the [Docker website.](https://docs.docker.com/engine/installation/). There are additional requirements listed there for Mac and Windows.
+The Docker application itself is available for Linux, MacOS 10.10.3 or higher and Windows 10 Pro, Enterprise and Education editions from the [Docker website.](https://docs.docker.com/engine/installation/). There are additional requirements listed there.
 
 Once installed, the image can be downloaded by running: 
 
