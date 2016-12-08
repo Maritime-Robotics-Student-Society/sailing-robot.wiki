@@ -3,7 +3,7 @@
 
 | Name  |Model   |  Document | Library  | Node  |
 |---|---|---|---|---|
-|  Accelerometer & Compass | LSM303D  | polulu(https://www.pololu.com/file/0J703/LSM303D.pdf)  | https://github.com/pololu/lsm303-arduino  |Wind_direction Heading   |
+|  Accelerometer & Compass | LSM303D  | [Polulu](https://www.pololu.com/file/0J703/LSM303D.pdf)  | https://github.com/pololu/lsm303-arduino  |Wind_direction Heading   |
 |  Gyro  |  L3GD20H |  https://www.pololu.com/file/0J731/L3GD20H.pdf | https://github.com/pololu/l3g-arduino  | Heading  |
 |  GPS  |    Ublox MAX M8Q     |     https://www.u-blox.com/sites/default/files/MAX-M8_DataSheet_(UBX-13004644).pdf     |       |
 
