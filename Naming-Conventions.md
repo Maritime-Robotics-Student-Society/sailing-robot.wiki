@@ -150,7 +150,7 @@ Data type: `[Float32]`
 
 ##### `rudder_control`
 Data type: `[Int16]`
-    - In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
+   - In degrees, giving the angle at which the rudder should be for achieving the current goal heading (see figure above)
 
 ##### `tack_rudder` (OVERWRITES: rudder_control)
 Data type: `[Float32]`
@@ -191,43 +191,43 @@ Data type: `[Int32]`
 
 ##### `debugging_2D_plot`
 Data type: `[MarkerArray]`
-    - Pulish the history of the boat position for RViz
+   - Pulish the history of the boat position for RViz
 
 ##### `debugging_2D_plot_origin`
 Data type: `[NavSatFix]`
-    - Pulish map origin position for RViz
+   - Pulish map origin position for RViz
 
 ##### `debugging_2D_plot_wp`
 Data type: `[MarkerArray]`
-    - Pulish the waypoints for RViz
+   - Pulish the waypoints for RViz
 
 ##### `gps_fix`
 Data type: `[gpswtime]`
-    - Publish the gps time as well as the boat position
+   - Publish the gps time as well as the boat position
 
 ##### `gps_satellites`
 Data tyoe: `[Int16]`
-    - Publish the amount of satellites visible by the gps
+   - Publish the amount of satellites visible by the gps
 
 ##### `mag_x_comp`
 Data type: `[Float32]`
-    - magnetometer X compensated
+   - magnetometer X compensated
 
 ##### `mag_y_comp`
 Data type: `[Float32]`
-    - magnetometer Y compensated
+   - magnetometer Y compensated
 
 ##### `mag_x`
 Data type: `[Float32]`
-    - raw magnetometer X
+   - raw magnetometer X
 
 ##### `mag_y`
 Data type: `[Float32]`
-    - raw magnetometer Y
+   - raw magnetometer Y
 
 ##### `mag_z`
 Data type: `[Float32]`
-    - raw magnetometer Z
+   - raw magnetometer Z
 
 
 
