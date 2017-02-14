@@ -103,7 +103,7 @@
 [![RPi pinouts](http://bit.ly/2a11O9f)](http://bit.ly/2a11O9f "RPi pinouts")
 
 ### Full RPi GPIO pins
-[![RPi pinouts](http://bit.ly/2aiTO0W)](http://bit.ly/2aiTO0W "RPi all pin")
+[![RPi pinouts](https://i.stack.imgur.com/sVvsB.jpg)](https://i.stack.imgur.com/sVvsB.jpg "RPi all pin")
 
 <!-- Since the Arduinos aren't used anymore these are commented out
 ### For the Servos
