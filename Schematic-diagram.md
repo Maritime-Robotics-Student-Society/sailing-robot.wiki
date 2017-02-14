@@ -100,11 +100,12 @@
 [![Multiplexer pinouts](http://bit.ly/2a9GjUT)](http://bit.ly/2a9GjUT "Multiplexer pinouts")
 
 ### For the RPi
-[![RPi pinouts](http://bit.ly/2a11O9f)](http://bit.ly/2a11O9f "RPi pinouts")
+[![RPi pinouts](https://cloud.githubusercontent.com/assets/4785303/22947335/88788d62-f2f2-11e6-89f5-b904ce63397e.png
+)](https://cloud.githubusercontent.com/assets/4785303/22947335/88788d62-f2f2-11e6-89f5-b904ce63397e.png
+ "RPi pinouts")
 
 ### Full RPi GPIO pins
 [![RPi pinouts](https://i.stack.imgur.com/sVvsB.jpg)](https://i.stack.imgur.com/sVvsB.jpg "RPi all pin")
-
 <!-- Since the Arduinos aren't used anymore these are commented out
 ### For the Servos
 [![Sensors pinouts](http://bit.ly/24ATzlm)](http://bit.ly/24ATzlm "Servos pinouts")
