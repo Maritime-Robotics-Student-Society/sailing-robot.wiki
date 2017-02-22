@@ -15,7 +15,7 @@ This wiki page includes documents on software and electronics. Hardware and boat
 
 ## Feedback and trouble shooting 
 
-For issues related to our code, fire us an [issue](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/issues).
+For issues related to our code, file an [issue](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/issues).
 
 ## Awards
 
