@@ -40,4 +40,5 @@
   * [Viana do Castelo](Viana-do-Castelo-Coordinates)
   * [Eastleigh lake](Eastleigh-Lake-water-test)
 
- *Bag files*
+ *Voyage logs*
+   *[Test logfile](Test-logfile)
