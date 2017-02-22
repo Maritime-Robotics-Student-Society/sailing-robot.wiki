@@ -41,4 +41,4 @@
   * [Eastleigh lake](Eastleigh-Lake-water-test)
 
  *Voyage logs*
-   *[Test logfile](Test-logfile)
+   * [Test logfile](Test-logfile)
