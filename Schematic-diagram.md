@@ -97,7 +97,7 @@
 
 ## Pictures for Pinouts
 ### For the Multiplexer
-[![Multiplexer pinouts](http://bit.ly/2a9GjUT)](http://bit.ly/2a9GjUT "Multiplexer pinouts")
+[![Multiplexer pinouts](http://i67.tinypic.com/bgwgfb.png)](http://i67.tinypic.com/bgwgfb.png "Multiplexer pinouts")
 
 ### For the RPi
 [![RPi pinouts](http://i65.tinypic.com/2qasg7r.png)](http://i65.tinypic.com/2qasg7r.png "RPi pinouts")
