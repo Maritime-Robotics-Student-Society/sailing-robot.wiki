@@ -13,7 +13,7 @@
 
  * [Electronic components](Electronic-hardware-list)
  * [Wiring of Hardware](Schematic-diagram)
- * [Maintain SD image of Raspberry Pi](Maintain-and-emulate-(Linux-Mac-Win)-SD-image-with-Raspbian-ROS)
+ * [Maintain and emulate (Linux/Mac/Win) SD image of Raspberry Pi](Maintain-and-emulate-(Linux-Mac-Win)-SD-image-with-Raspbian-ROS)
 
 * Software system
  * [Naming Conventions](Naming-conventions)
