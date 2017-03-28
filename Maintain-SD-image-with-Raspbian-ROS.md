@@ -1,5 +1,7 @@
 # Generate a new image
-see samepage, firmware section
+(see samepage, firmware section)
+* ```dd bs=4M if=/dev/whereverSDcard of=/path/to/img/file.img; sync```
+* Can be easily compressed to about ~2Gb using
 
 # Flash current image copy
 * download current image copy from sailing robot google drive https://drive.google.com/open?id=0B0Wl35F24aqXUUdLUVBCVzlTZnc
@@ -10,6 +12,10 @@ see samepage, firmware section
 # Shrink the image
 If the SD card is smaller than the one used for the backup you can shrink the image before the copy, everything is explained here: http://softwarebakery.com/shrinking-images-on-linux . 
 
-If needed one can delete some files first (rosbags for examples) by mounting the image locally.
+If needed one can delete some files first (rosbags for example) by mounting the image locally.
 
 ``` sudo mount -o loop path/to/img/file.img somewhere/to/mount ```
+
+# QEMU emulator
+(following ![](https://github.com/dhruvvyas90/qemu-rpi-kernel/wiki/Emulating-Jessie-image-with-4.x.xx-kernel))
+
