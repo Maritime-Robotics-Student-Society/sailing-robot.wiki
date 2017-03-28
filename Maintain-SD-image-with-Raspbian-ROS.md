@@ -19,5 +19,7 @@ If needed one can delete some files first (rosbags for example) by mounting the 
 # QEMU emulator
 (following <https://github.com/dhruvvyas90/qemu-rpi-kernel/wiki/Emulating-Jessie-image-with-4.x.xx-kernel>)
 
-Needs a ```.img``` file from the RPi and a [ARM kernel](https://github.com/dhruvvyas90/qemu-rpi-kernel/wiki/Emulating-Jessie-image-with-4.x.xx-kernel), `kernel-qemu-4.4.13-jessie`
+Needs a ```.img``` file from the RPi and a [ARM kernel](https://github.com/dhruvvyas90/qemu-rpi-kernel), `kernel-qemu-4.4.13-jessie` in our case.
+
+Currently these files are in Tabarly: `~/kernel-qemu-4.4.13-jessie` and `~/SDCardBack28March17.img`.
 
