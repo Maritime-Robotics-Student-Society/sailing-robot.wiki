@@ -1,7 +1,7 @@
 # Generate a new image
 (see samepage, firmware section)
 * ```dd bs=4M if=/dev/whereverSDcard of=/path/to/img/file.img; sync```
-* Can be easily compressed to about ~2Gb using
+* Can be easily compressed to about ~2Gb
 
 # Flash current image copy
 * download current image copy from sailing robot google drive https://drive.google.com/open?id=0B0Wl35F24aqXUUdLUVBCVzlTZnc
@@ -17,5 +17,7 @@ If needed one can delete some files first (rosbags for example) by mounting the 
 ``` sudo mount -o loop path/to/img/file.img somewhere/to/mount ```
 
 # QEMU emulator
-(following ![](https://github.com/dhruvvyas90/qemu-rpi-kernel/wiki/Emulating-Jessie-image-with-4.x.xx-kernel))
+(following <https://github.com/dhruvvyas90/qemu-rpi-kernel/wiki/Emulating-Jessie-image-with-4.x.xx-kernel>)
+
+Needs a ```.img``` file from the RPi and a [ARM kernel](https://github.com/dhruvvyas90/qemu-rpi-kernel/wiki/Emulating-Jessie-image-with-4.x.xx-kernel), `kernel-qemu-4.4.13-jessie`
 
