@@ -13,7 +13,7 @@
 
  * [Electronic components](Electronic-hardware-list)
  * [Wiring of Hardware](Schematic-diagram)
- * [SD image of Raspberry Pi](SD-image-with-Raspbian-ROS)
+ * [Maintain SD image of Raspberry Pi](Maintain-SD-image-with-Raspbian-ROS)
 
 * Software system
  * [Naming Conventions](Naming-conventions)
