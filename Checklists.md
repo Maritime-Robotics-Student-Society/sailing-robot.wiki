@@ -4,8 +4,6 @@
 * SSH onto Raspberry Pi
 * copy newest firmware to RPi
 * roslaunch on Raspberry Pi
-* Correctly flashed Arduino
-* Plug arduino in RPi USB
 * Power supply to servo motors
 * Test rudder, sail servo (use rostopic pub /topic_name std_msgs/Int16 $value)
 * Connect Wind speed sensor, test
