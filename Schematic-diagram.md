@@ -100,7 +100,7 @@
 [![Multiplexer pinouts](http://i67.tinypic.com/bgwgfb.png)](http://i67.tinypic.com/bgwgfb.png "Multiplexer pinouts")
 
 ### For the RPi
-[![RPi pinouts](http://i65.tinypic.com/2qasg7r.png)](http://i65.tinypic.com/2qasg7r.png "RPi pinouts")
+[![RPi pinouts](http://i68.tinypic.com/sw6a9k.jpg)](http://i68.tinypic.com/sw6a9k.jpg "RPi pinouts")
 
 ### Full RPi GPIO pins
 [![RPi pinouts](https://i.stack.imgur.com/sVvsB.jpg)](https://i.stack.imgur.com/sVvsB.jpg "RPi all pin")
