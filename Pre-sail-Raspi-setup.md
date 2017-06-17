@@ -1,5 +1,5 @@
 * Ensure the Raspi has the latest version of the code; see [git pushing directly to the Raspi](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Git-push-directly-to-the-raspi).
-* In the utilities directory, run `setclock` - this will prompt for the date, and get the time from GPS messages.
+* In the utilities directory, run `setclock` - this will get the date & time from GPS messages.
 * Start `roscore`, and then run `run_calibration.sh`.
    - Do the calibration dance until the numbers stabilise.
    - Twiddle the wind sensor until the numbers stabilise
