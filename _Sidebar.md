@@ -1,37 +1,37 @@
 [Home](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki)
 * Getting Started
     * [Install Virtual Machine (Windows and Mac users)](Virtual-Machine-for-Windows-Mac-users)
- * [Docker](Docker)
- * [Install ROS](Install-of-ROS-Indigo)
- * [Using repository](Using-the-repository)
- * [Learning ROS](Learning-ROS)
- * [Run simulator](Simulator)
- * [Monitor the boat position](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Rviz:-2D-plot-of-our-boat)
- * [Simulator Challenge](Simulator-challenge)
+    * [Docker](Docker)
+    * [Install ROS](Install-of-ROS-Indigo)
+    * [Using repository](Using-the-repository)
+    * [Learning ROS](Learning-ROS)
+    * [Run simulator](Simulator)
+    * [Monitor the boat position](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Rviz:-2D-plot-of-our-boat)
+    * [Simulator Challenge](Simulator-challenge)
 
 * Hardware system
 
- * [Electronic components](Electronic-hardware-list)
- * [Wiring of Hardware](Schematic-diagram)
- * [Maintain and emulate (Linux/Mac/Win) SD image of Raspberry Pi](Maintain-and-emulate-(Linux-Mac-Win)-SD-image-with-Raspbian-ROS)
+    * [Electronic components](Electronic-hardware-list)
+    * [Wiring of Hardware](Schematic-diagram)
+    * [Maintain and emulate (Linux/Mac/Win) SD image of Raspberry Pi](Maintain-and-emulate-(Linux-Mac-Win)-SD-image-with-Raspbian-ROS)
 
 * Software system
- * [Naming Conventions](Naming-conventions)
- * [Tasks framework](Tasks-framework)
- * [Simulator](Simulator)
+    * [Naming Conventions](Naming-conventions)
+    * [Tasks framework](Tasks-framework)
+    * [Simulator](Simulator)
 
 * Sail preparation 
- * [Setup on Raspberry Pi](Pre-sail-Raspi-setup)
- * [Update latest software](Git-Push-on-Raspberry-(offline-Git))
- * [Create basestation](Share-wifi-connection)
- * [Join ROS network](Join-ROS-network)
- * [Calibration and task generation](Utility-scripts)
- * [Checklist](Checklists) 
+    * [Setup on Raspberry Pi](Pre-sail-Raspi-setup)
+    * [Update latest software](Git-Push-on-Raspberry-(offline-Git))
+    * [Create basestation](Share-wifi-connection)
+    * [Join ROS network](Join-ROS-network)
+    * [Calibration and task generation](Utility-scripts)
+    * [Checklist](Checklists) 
  
 
 * Development guide
- * Software development
- * Hardware development
+    * Software development
+    * Hardware development
  
 * Miscellaneous
  
