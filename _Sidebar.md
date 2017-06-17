@@ -1,6 +1,6 @@
 [Home](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki)
 * Getting Started
- * [Install Virtual Machine (Windows and Mac users)](Virtual-Machine-for-Windows-Mac-users)
+    * [Install Virtual Machine (Windows and Mac users)](Virtual-Machine-for-Windows-Mac-users)
  * [Docker](Docker)
  * [Install ROS](Install-of-ROS-Indigo)
  * [Using repository](Using-the-repository)
