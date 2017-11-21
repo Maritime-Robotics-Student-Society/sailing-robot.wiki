@@ -34,3 +34,24 @@ We have two different apparoches to use ROS on Mac.
    `curl https://raw.githubusercontent.com/mikepurvis/ros-install-osx/master/install | bash`
 
  if it didn't work please contact Tony for some help. 
+
+## Post installation setup
+Once you have the virtual machine running there is still a couple of steps that needs to be done:
+* Clone the github repository in your home folder:
+```
+git clone https://github.com/Maritime-Robotics-Student-Society/sailing-robot.git
+```
+* Install the needed dependencies for the sailing robot
+```
+~/sailing-robot/utilities/setup_scripts/Install_needed_packages.sh
+```
+* Run catkin_make in the sailing-robot folder
+```
+cd ~/sailing-robot
+catkin_make
+```
+* Add the setup.bash to your .bashrc
+```
+echo "source ~/sailing-robot/devel/setup.bash" >> ~/.bashrc
+```
+* And that's all!
