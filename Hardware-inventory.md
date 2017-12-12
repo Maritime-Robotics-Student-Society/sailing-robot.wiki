@@ -16,12 +16,12 @@ We are using the 400 Series from Bulgin
 ## 8 pins connectors
 |   |   |   |   |
 |---|---|---|---|
-| 1 | fixed     | socket | PX0411/08S[link](http://uk.farnell.com/bulgin/px0411-08s-6065/socket-in-line-8way/dp/3841091?ost=px0411%2F08S&iscrfnonsku=false&ddkey=http%3Aen-GB%2FElement14_United_Kingdom%2Fsearch) |
-| 3 | non fixed | plug   | PX0410/08P[link](https://uk.rs-online.com/web/p/industrial-automation-circular-connectors/8418881/)|
+| 1 | fixed     | socket | PX0411/08S[link](https://www.mouser.co.uk/ProductDetail/Bulgin/PX0411-08S-6065/?qs=sGAEpiMZZMvG94qpybaIZVun5jy5Nc0gDRHnRGHWgz0%3d) |
+| 3 | non fixed | plug   | PX0410/08P[link](https://www.mouser.co.uk/ProductDetail/Bulgin/PX0410-08P-6065/?qs=sGAEpiMZZMvG94qpybaIZVun5jy5Nc0g%2fEofzqmGVYc%3d)|
 
 |   |   |   |   |
 |---|---|---|---|
-| 0 | fixed     | plug    | PX0411/08P[link](http://uk.farnell.com/bulgin/px0411-08p-6065/plug-in-line-8way/dp/3841029?ost=PX0411%2F08P%2F6065&scope=partnumberlookahead&exaMfpn=true&searchref=searchlookahead&iscrfnonsku=false&ddkey=http%3Aen-GB%2FElement14_United_Kingdom%2Fw%2Fsearch)|
+| 0 | fixed     | plug    | PX0411/08P[link](https://www.mouser.co.uk/ProductDetail/Bulgin/PX0411-08P-6065/?qs=sGAEpiMZZMvG94qpybaIZVun5jy5Nc0gu7nrGL%252bMdOM%3d)|
 | 0 | non fixed | socket  | PX0410/08S[link](http://uk.farnell.com/bulgin/px0410-08s-6065/circular-conn-receptacle-8-way/dp/3840888?MER=sy-me-pd-mi-acce)|
 
 ## pins headers
