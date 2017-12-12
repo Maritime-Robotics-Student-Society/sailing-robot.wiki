@@ -25,5 +25,5 @@ We are using the 400 Series from Bulgin
 | 0 | non fixed | socket  | PX0410/08S[link](http://uk.farnell.com/bulgin/px0410-08s-6065/circular-conn-receptacle-8-way/dp/3840888?MER=sy-me-pd-mi-acce)|
 
 ## pins headers
-* 41 plug
-* 14 socket
+* 41 plug solder [link](https://www.mouser.co.uk/Search/ProductDetail.aspx?qs=xh6E4zEJdPmdNjvh6kluwA%3d%3d)
+* 14 socket solder [link](https://www.mouser.co.uk/Search/ProductDetail.aspx?qs=xh6E4zEJdPlMQuzAR8j72w%3d%3d)
