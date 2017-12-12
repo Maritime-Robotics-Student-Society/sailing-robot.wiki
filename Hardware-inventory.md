@@ -5,9 +5,10 @@ We are using the 400 Series from Bulgin
 ## 4 pins connectors
 |   |   |   |   |
 |---|---|---|---|
-| 2 | fixed     | socket |
-| 5 | non fixed | plug   |
+| 2 | fixed     | socket |PX0411/04S|
+| 5 | non fixed | plug   |PX0410/04P|
 
+### Not used:
 |   |   |   |   |
 |---|---|---|---|
 | 1 | fixed     | plug    |
@@ -19,6 +20,8 @@ We are using the 400 Series from Bulgin
 | 1 | fixed     | socket | PX0411/08S[link](https://www.mouser.co.uk/ProductDetail/Bulgin/PX0411-08S-6065/?qs=sGAEpiMZZMvG94qpybaIZVun5jy5Nc0gDRHnRGHWgz0%3d) |
 | 3 | non fixed | plug   | PX0410/08P[link](https://www.mouser.co.uk/ProductDetail/Bulgin/PX0410-08P-6065/?qs=sGAEpiMZZMvG94qpybaIZVun5jy5Nc0g%2fEofzqmGVYc%3d)|
 
+
+### Not used:
 |   |   |   |   |
 |---|---|---|---|
 | 0 | fixed     | plug    | PX0411/08P[link](https://www.mouser.co.uk/ProductDetail/Bulgin/PX0411-08P-6065/?qs=sGAEpiMZZMvG94qpybaIZVun5jy5Nc0gu7nrGL%252bMdOM%3d)|
