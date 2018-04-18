@@ -8,7 +8,7 @@ The Docker application itself is available for Linux, MacOS 10.10.3 or higher an
 
 Once installed, the image can be downloaded by running: 
 
-`docker pull jamak9/sailing-robot`
+`docker pull sotonsailbot/ros:indigo`
 
 # Scripts
 
@@ -16,11 +16,11 @@ I have 3 scripts that I use that help with running and interacting with the cont
 
 ### sailing-robot.sh
 
-`docker run --name sailing-robot -h sailing-robot -v <Path to your sailing-robot github clone here>:/home/pi/sailing-robot --rm -it jamak9/sailing-robot:indigo`
+`docker run --name sailing-robot -h sailing-robot -v <Path to your sailing-robot github clone here>:/home/pi/sailing-robot --rm -it sotonsailbot/ros:indigo`
 
 The docker image does not include a clone of the github repository, instead it sets up a direct link between /home/pi/sailing-robot within the container and your clone of the github repositiry on your computer. For this to work you need to change **\<Path to your sailing-robot github clone here\>** in the above script to the correct location.  This allows the python code to be immediately available to ROS inside the container after you have edited it on your computer. This direct link works both ways, so anything that you edit within /home/pi/sailing-robot directly edits the corresponding files on your computer.
 
-On macOS, you may need publish the port to host first `docker run -p 2222:22 -it jamak9/sailing-robot`, start SSH service inside container, then access your container with `ssh -p 2222 pi@localhost`. 
+On macOS, you may need publish the port to host first `docker run -p 2222:22 -it sotonsailbot/ros:indigo`, start SSH service inside container, then access your container with `ssh -p 2222 pi@localhost`. 
 
 When the above is run, you will find your self at the command prompt within the docker container.
 
