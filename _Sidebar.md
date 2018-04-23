@@ -2,7 +2,7 @@
 * Getting Started
     * [Install Virtual Machine (Windows and Mac users)](Virtual-Machine-for-Windows-Mac-users)
     * [Docker](Docker)
-    * [Install ROS](Install-of-ROS-Indigo)
+    * [Install ROS](Install-of-ROS)
     * [Using repository](Using-the-repository)
     * [Learning ROS](Learning-ROS)
     * [Run simulator](Simulator)
