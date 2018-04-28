@@ -44,3 +44,4 @@
 * A print version of the wiki (especially for wiring)
 * set of sails
 * Batteries
+* Chest waiders
