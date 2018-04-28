@@ -14,12 +14,33 @@
 * Connect GPS, test fix
 
 
-# Water test check:
-* Charge batteries !!!
-* Bring water for operators 
-* Keep the same name for rosbag files
-* Bring a tool box
-* Bring a print version of this wiki (especially for wiring)
-* Make sure we have a 2 colors boat
+# Water test check list:
+## To do before the test:
+* Charge batteries: 
+  * power bank (for the pi)
+  * 4 AA for the servor
+  * AA for the remote control
+  * laptops (Tabarly)
+* Write launch file for the day
+* Send the last version of the code to the pi (with `push2pi.sh` script in /piaccess)
 
-[Here's the checklist](Itchen Lake Water Test Checklist)
+## To bring:
+* Water for operators 
+* A towel to dry the boat
+* Tabarly
+* Wifi extender
+* Spare parts:
+  * GPS
+  * wifi dongle
+  * wires
+  * wind sensor
+* Water proofing material:
+  * tampons
+  * tape
+  * silicone
+* Cable ties
+* Tool box
+* Bumblebee tape
+* A print version of the wiki (especially for wiring)
+* set of sails
+* Batteries
