@@ -1,10 +1,12 @@
 # Matplotlib Node
 A node named `debugging_2D_plot_matplot` can be run to see a live plot of the boat, it is especially usefull with the simulator.
 
-To display the plot just run after:
+To display the plot just run this line after having launch the launchfile (with roslaunch):
 ```
 rosrun sailing_robot debugging_2D_plot_matplot
 ```
+
+If used with a rosbag the parameter file used during the recording should be loaded as well.
 
 # Rviz
 Rviz is a software part of the ROS environment, it is however sometimes hard to make it works specially on virtual machines, if having trouble with it should use the matplotlib node.
