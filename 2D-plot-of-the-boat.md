@@ -9,7 +9,7 @@ rosrun sailing_robot debugging_2D_plot_matplot
 If used with a rosbag the parameter file used during the recording should be loaded as well.
 
 # Rviz
-Rviz is a software part of the ROS environment, it is however sometimes hard to make it works specially on virtual machines, if having trouble with it should use the matplotlib node.
+Rviz is a software part of the ROS environment, it is however sometimes hard to make it works specially on virtual machines, if having trouble with it you should use the matplotlib node.
 
 If you want to plot a map bellow the boat the ros package `rviz_satellite` is needed:
 ``` 
