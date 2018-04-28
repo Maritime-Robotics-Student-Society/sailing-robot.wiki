@@ -18,7 +18,7 @@
 ## To do before the test:
 * Charge batteries: 
   * power bank (for the pi)
-  * 4 AA for the servor
+  * 4 AA for the servos
   * 8 AA for the remote control
   * laptops (Tabarly)
 * Write launch file for the day
