@@ -24,7 +24,7 @@
 
 * Sail preparation 
     * [Setup on Raspberry Pi](Pre-sail-Raspi-setup)
-    * [Update latest software](Git-Push-on-Raspberry-(offline-Git))
+    * [Pi access: offline git and more](Pi-access:-offline-Git-and-more)
     * [Create basestation](Share-wifi-connection)
     * [Join ROS network](Join-ROS-network)
     * [Calibration and task generation](Utility-scripts)
