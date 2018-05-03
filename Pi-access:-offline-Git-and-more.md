@@ -1,8 +1,7 @@
 To push to the Raspi without going through the internet, first ensure that you have ssh access to the Raspi. To save retyping the password each time you connect, copy your SSH public key to it:
-
+```
     ssh-copy-id pi@192.168.12.1
-
-(All examples assume the Raspi has the IP address 192.168.12.1; if it's a different address, use that)
+```
 # piaccess folder
 The `/piaccess` folder contains a variety of scripts that are used to ease the connection with the raspberry pi. They have to be run on your local machine while connected to the raspberry pi wifi access point.
 
