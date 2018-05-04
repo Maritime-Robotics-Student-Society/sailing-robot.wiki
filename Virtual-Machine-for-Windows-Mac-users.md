@@ -43,7 +43,7 @@ git clone https://github.com/Maritime-Robotics-Student-Society/sailing-robot.git
 ```
 * Install the needed dependencies for the sailing robot
 ```
-~/sailing-robot/utilities/setup_scripts/Setup_ALL.sh laptop
+~/sailing-robot/utilities/setup_scripts/Setup_ALL.sh workstation
 ```
 * Run catkin_make in the sailing-robot folder
 ```
