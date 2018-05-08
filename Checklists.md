@@ -15,6 +15,7 @@
 * Decide which set of sails to bring (adapt the launch file accordingly)
 * Test connectivity of i2c devices (with `i2cdetect -y 1`)
 * Test servos end stop with `test-calibration.launch` launch file
+
 Optional:
 * Check wind sensor output
 * Check Xsens reading 
