@@ -14,14 +14,18 @@
 * Try Xsens calibration (with `mt` and piaccess script)
 * Decide which set of sails to bring (adapt the launch file accordingly)
 * Test connectivity of i2c devices (with `i2cdetect -y 1`)
-* Test servos end stop with `standby.launch` launch file
-
+* Test servos end stop with `test-calibration.launch` launch file
+Optional:
+* Check wind sensor output
+* Check Xsens reading 
+* Check GPS fix
 
 ## To bring:
 * Water for operators 
 * A towel to dry the boat
 * Tabarly
-* Wifi extender
+* Wifi extender 
+* Boat stand (chair)
 * Spare parts:
   * GPS
   * wifi dongle
@@ -32,7 +36,7 @@
   * tape
   * silicone
 * Cable ties
-* Tool box
+* Toolbox
 * Bumblebee tape
 * A print version of the wiki (especially for wiring)
 * set of sails
@@ -43,9 +47,9 @@
 ## To do at the test location:
 * Connect the mast/windsensor wire
 * Connect the pi to the battery and try to ssh to it
-* Calibrate the Xsens IMU (without the mast on)
+* Calibrate and check the Xsens IMU (without the mast on)
 * Assemble the mast and sails
-* Check remote control and servo wiggle with `standby.launch` launch file
+* Check remote control and servo wiggle with `test-calibration.launch` launch file
 * Check launch file for the day (check parameter file used as well)
 * Check if a GPS fix can be obtained (with `rostopic echo /position` for example)
 * Waterproof the boat: both the servo control hatch and the raspberry pi one
