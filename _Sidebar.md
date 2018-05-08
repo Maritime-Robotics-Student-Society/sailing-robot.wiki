@@ -23,7 +23,6 @@
     * [Simulator](Simulator)
 
 * Sail preparation 
-    * [Setup on Raspberry Pi](Pre-sail-Raspi-setup)
     * [Pi access: offline git and more](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Pi-access:-offline-Git-and-more)
     * [Create basestation](Share-wifi-connection)
     * [Join ROS network](Join-ROS-network)
