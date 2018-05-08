@@ -7,6 +7,8 @@
   * laptops (Tabarly)
 * Write launch file for the day
 * Check weather forecast (and tide)
+* Git pull on Tabarly
+
 
 ## To do just before leaving for the test location:
 * Power up the raspberry pi, ssh to it
