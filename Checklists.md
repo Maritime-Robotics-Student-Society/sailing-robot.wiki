@@ -48,6 +48,7 @@
 * Assemble the mast and sails
 * Check remote control and servo wiggle with `standby.launch` launch file
 * Check launch file for the day (check parameter file used as well)
-* Check if a GPS fix can be obtain (with `rostopic echo /position` for example)
+* Check if a GPS fix can be obtained (with `rostopic echo /position` for example)
 * Waterproof the boat: both the servo control hatch and the raspberry pi one
 * Run the launch file in a **screen** before putting the boat in the water
+If all the previous steps were a success you can put the boat in the water \o/ (and monitor with the dashboard and/or `piaccess/live-2D-plot.sh`)
