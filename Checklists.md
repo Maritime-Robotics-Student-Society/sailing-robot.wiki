@@ -6,12 +6,11 @@
   * 8 AA for the remote control
   * laptops (Tabarly)
 * Write launch file for the day
-* Send the last version of the code to the pi (with `push2pi.sh` script in /piaccess)
 * Check weather forecast (and tide)
 
 ## To do just before leaving for the test location:
 * Power up the raspberry pi, ssh to it
-* Update the code on the raspberry pi with `piaccess/push2pi.sh`
+* Send the last version of the code to the pi (with `push2pi.sh` script in /piaccess)
 * Try Xsens calibration (with `mt` and piaccess script)
 * Decide which set of sails to bring (adapt the launch file accordingly)
 * Test connectivity of i2c devices (with `i2cdetect -y 1`)
