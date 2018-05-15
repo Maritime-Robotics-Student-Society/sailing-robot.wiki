@@ -44,6 +44,10 @@ Optional:
 * A print version of the wiki (especially for wiring)
 * set of sails
 * Batteries
+* rubber bands (for wind vane)
+* pen
+* print of the test location wiki page (map+waypoints)
+* this checklist
 * Chest waiders
 * Business cards
 
@@ -52,6 +56,7 @@ Optional:
 * Connect the pi to the battery and try to ssh to it
 * Calibrate and check the Xsens IMU (without the mast on)
 * Assemble the mast and sails
+* Calibrate wind sensor
 * Check remote control and servo wiggle with `test-calibration.launch` launch file
 * Check launch file for the day (check parameter file used as well)
 * Check if a GPS fix can be obtained (with `rostopic echo /position` for example)
@@ -62,7 +67,7 @@ Optional:
 
 ## To do after a test
 * Commit any changes that have been made on the raspberry pi
-* Commit any changes that have been made on tabarly
+* Commit any changes that have been made on tabarly (don't forget notes in recorded_data/notes)
 * Run `pullfrompi.sh` on tabarly
 * Get bag and log files from the raspberry pi onto tabarly and run syncthing
 * Write a blog post about the sailing day ;)
