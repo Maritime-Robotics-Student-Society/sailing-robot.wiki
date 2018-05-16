@@ -70,4 +70,5 @@ Optional:
 * Commit any changes that have been made on tabarly (don't forget notes in recorded_data/notes)
 * Run `pullfrompi.sh` on tabarly
 * Get bag and log files from the raspberry pi onto tabarly and run syncthing
+* Investigate what went wrong
 * Write a blog post about the sailing day ;)
