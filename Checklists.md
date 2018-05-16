@@ -7,10 +7,9 @@
   * laptops (Tabarly)
 * Write launch file for the day
 * Check weather forecast (and tide)
-* Git pull on Tabarly
-
 
 ## To do just before leaving for the test location:
+* Git pull on Tabarly
 * Power up the raspberry pi, ssh to it
 * Send the last version of the code to the pi (with `push2pi.sh` script in /piaccess)
 * Try Xsens calibration (with `mt` and piaccess script)
