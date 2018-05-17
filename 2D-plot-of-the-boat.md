@@ -1,13 +1,15 @@
 # Matplotlib Node
-A node named `debugging_2D_plot_matplot` can be run to see a live plot of the boat, it is especially usefull with the simulator.
+A node named `debugging_2D_plot_matplot` can be run to see a live plot of the boat, it can be used with the simulator, when playing back rosbags or in live when the boat is in the water (see `piaccess/live-2D-plot.sh`).
 
-To display the plot just run this line after having launch the launchfile (with roslaunch):
+To display the plot just run this line after having launch the launchfile (with roslaunch) or while a rosbag is being played:
 ```
 rosrun sailing_robot debugging_2D_plot_matplot
 ```
 
-If used with a rosbag the parameter file used during the recording should be loaded as well.
-
+If used with a rosbag the parameter file used during the recording should be loaded as well with:
+```
+rosparam load  params-dump_XXX_20XX-XX-XXTXX.XX.XX.json
+```
 ![](http://pix.toile-libre.org/upload/original/1525165331.png)
 
 # Rviz
