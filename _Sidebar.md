@@ -6,7 +6,7 @@
     * [Using repository](Using-the-repository)
     * [Learning ROS](Learning-ROS)
     * [Run simulator](Simulator)
-    * [Monitor the boat position](2D-plot-of-the-boat)
+    * [2D visualisation of the boat](2D-plot-of-the-boat)
     * [Simulator Challenge](Simulator-challenge)
     * [Rosbag Analysis](ROS-bag-analysis)
 
