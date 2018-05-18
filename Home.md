@@ -1,6 +1,6 @@
 
 ![Imgur](http://i.imgur.com/71942qv.jpg)
-We are a group of University of Southampton students designing and building open-source autonomous sailing robot. Our ultimate goal is to develop a sustainable sailing platform that used for long distance, low cost oceanographic survey. Find more updates on our work on [our website](http://www.sotonsailrobot.org/) and [hackaday](https://hackaday.io/project/13096-southampton-sailing-robot)
+We are a group of University of Southampton students designing and building an open-source autonomous sailing robot. Our ultimate goal is to develop a sustainable sailing platform that used for long distance, low-cost oceanographic survey. Find more updates on our work on [our blog](https://blog.sotonsailrobot.org/) and [hackaday](https://hackaday.io/project/13096-southampton-sailing-robot)
 
 
 
@@ -10,10 +10,10 @@ You can try our code in [simulator](Simulator) with your own computer (if you ha
  
 When you are happy with your code, you can test those code with [real hardware](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/wiki/Electronic-hardware-list). 
 
-This wiki page includes documents on software and electronics. Hardware and boat construction guidance is available on [Hackaday](https://hackaday.io/project/13096-southampton-sailing-robot).
+This wiki page includes documents on software and electronics. Hardware and boat construction guidance are available on [Hackaday](https://hackaday.io/project/13096-southampton-sailing-robot).
 
 
-## Feedback and trouble shooting 
+## Feedback and troubleshooting 
 
 For issues related to our code, file an [issue](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/issues).
 
@@ -24,7 +24,7 @@ For issues related to our code, file an [issue](https://github.com/Maritime-Robo
 **1 st place** World Robotics Sailing Competition 2017 *micro-sailing boat class*, Norway
 ## Resources
 [Lester Gilbert's Radio Sailing](http://www.onemetre.net):
-The encyclopaedia of one meter class sailing boat.  
+The encyclopaedia of one metre class sailing boat.  
 
 [World Robotics Sailing Competition](http://www.roboticsailing.org/):
 Official website of sailing robot competition.
