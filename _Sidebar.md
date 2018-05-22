@@ -11,11 +11,12 @@
     * [Rosbag Analysis](ROS-bag-analysis)
 
 * Hardware system
-
     * [Electronic components](Electronic-hardware-list)
     * [Wiring of Hardware](Schematic-diagram)
     * [Future mast wiring](Future-mast-wiring)
+    * [Waterproof connectors](Hardware-inventory)
     * [Maintain and emulate (Linux/Mac/Win) SD image of Raspberry Pi](Maintain-and-emulate-(Linux-Mac-Win)-SD-image-with-Raspbian-ROS)
+
 
 * Software system
     * [Naming Conventions](Naming-conventions)
