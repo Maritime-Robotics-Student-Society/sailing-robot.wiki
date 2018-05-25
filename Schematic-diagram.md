@@ -96,6 +96,16 @@
 -->
 
 ## Pictures for Pinouts
+### Complete schematic
+svg version available [here](https://raw.githubusercontent.com/Maritime-Robotics-Student-Society/Boat-construction/master/Electronics%20Mast/schematic.svg)
+![](https://raw.githubusercontent.com/Maritime-Robotics-Student-Society/Boat-construction/master/Electronics%20Mast/schematic.png)
+
+
+
+
+
+
+<!-- 
 ### For the Multiplexer
 [![Multiplexer pinouts](http://i67.tinypic.com/bgwgfb.png)](http://i67.tinypic.com/bgwgfb.png "Multiplexer pinouts")
 
@@ -104,13 +114,17 @@
 
 ### Full RPi GPIO pins
 [![RPi pinouts](https://i.stack.imgur.com/sVvsB.jpg)](https://i.stack.imgur.com/sVvsB.jpg "RPi all pin")
+-->
+
+
+
+
 <!-- Since the Arduinos aren't used anymore these are commented out
 ### For the Servos
 [![Sensors pinouts](http://bit.ly/24ATzlm)](http://bit.ly/24ATzlm "Servos pinouts")
 ### For the Sensors
 [![Sensors pinouts](http://bit.ly/1Yahic8)](http://bit.ly/1Yahic8 "Sensors pinouts")
 -->
-Click on each of them for full size; does not open in a new tab
 
 <!-- 
 This is the second half of the 2nd draft, which originally continued from the tables above
