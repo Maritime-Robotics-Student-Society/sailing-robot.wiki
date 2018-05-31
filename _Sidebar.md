@@ -21,6 +21,7 @@
 * Software system
     * [Naming Conventions](Naming-conventions)
     * [Tasks framework](Tasks-framework)
+    * [Helming node](Helming-node)
     * [Simulator](Simulator)
 
 * Sail preparation 
