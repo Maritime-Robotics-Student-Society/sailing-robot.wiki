@@ -1,4 +1,4 @@
-The helming node handles how a switch of tack is done. The associated code is [here](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/blob/master/src/sailing_robot/scripts/helming): 
+The helming node handles how a switch of tack is done. The associated code is [here](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/blob/master/src/sailing_robot/scripts/helming).
 The high level tells that a switch of tack is needed by changing the `sailing_state` topic from `normal` to `switch_to_stb_tack` or `switch_to_port_tack`. 
 
 The helming node will then try to tack or jibe to complete the manoeuvre. Any kind of tack or jibe is called a "procedure". The helming node implements several different procedures from simple tack (rudder in full position) to more complex ones like going at 80 degree for a bit to build up speed before tacking. And it tries each of them in order until it succeeds to switch tack. The order in which the procedure are tested is dynamic and depends on previous attempts and the time they took.
