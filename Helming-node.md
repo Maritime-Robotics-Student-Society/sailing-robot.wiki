@@ -1,7 +1,7 @@
-The helming node handles how a switch of tack is done. 
+The helming node handles how a switch of tack is done. The associated code is [here](https://github.com/Maritime-Robotics-Student-Society/sailing-robot/blob/master/src/sailing_robot/scripts/helming): 
 The high level tells that a switch of tack is needed by changing the `sailing_state` topic from `normal` to `switch_to_stb_tack` or `switch_to_port_tack`. 
 
-The helming node will then try to tack or jibe to complete the manoeuvre. Any kind of tack or jibe is called a "procedure". The helming node implements several different procedures from simple tack (rudder in full position) to more complex ones like going at 80 degree for a bit to build up speed before tacking. And it tries each of them in order until it succeeds to switch tack.
+The helming node will then try to tack or jibe to complete the manoeuvre. Any kind of tack or jibe is called a "procedure". The helming node implements several different procedures from simple tack (rudder in full position) to more complex ones like going at 80 degree for a bit to build up speed before tacking. And it tries each of them in order until it succeeds to switch tack. The order in which the procedure are tested is dynamic and depends on previous attempts and the time they took.
 
 # Parameters to set
 3 parameters are associated with the helming node and the procedure system:
@@ -11,13 +11,13 @@ The helming node will then try to tack or jibe to complete the manoeuvre. Any ki
 
 
 
-#
+# Implementation
 
 ### Functions `set_sail` and `set_rudder`
 These two functions are black boxes that publishes the appropriate messages to the hardware to set the sail at a particular position (either based on wind direction or at a specific position), or set the rudder at a particular angle.
 These two functions have to be used directly, and only these functions should publish `rudder_control` and `sheet_normalized` messages.
 
-### A Procedure
+### What is a Procedure?
 A procedure is a `class` that will handle a way of switching tack. It inherit from the `ProcedureBase` class that handles the timing for example. A procedure needs at least an `__init__` function will call the `ProcedureBase` one with super, and a `loop` function.
 The loop function is run at each time step, it shouldn't have any for/while loop in it nor any wait. It should call once the function `set_sail` and `set_rudder`. The `TackBasic` class is a good example of a minimal working procedure.
 
