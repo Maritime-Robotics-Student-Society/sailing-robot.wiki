@@ -25,6 +25,8 @@ Optional:
 ## To bring:
 * Water for operators 
 * A towel to dry the boat
+* boat keel
+* Remote control (with its AA batteries)
 * Tabarly
 * Wifi extender 
 * Boat stand (chair)
