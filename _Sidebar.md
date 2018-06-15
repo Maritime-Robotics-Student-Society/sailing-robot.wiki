@@ -38,11 +38,11 @@
  
 * Miscellaneous
  
-** *Waypoints*
+ * *Waypoints*
   * [Itchen lake](Itchen-Lake-Water-Test)
   * [Viana do Castelo](Viana-do-Castelo-Coordinates)
   * [Eastleigh lake](Eastleigh-Lake-water-test)
   * [Southampton Sailing Club](Sailing-Club-water-test)
 
-** *Voyage logs*
+ * *Voyage logs*
    * [Log files](ROS-bags)
