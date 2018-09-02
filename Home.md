@@ -22,6 +22,9 @@ For issues related to our code, file an [issue](https://github.com/Maritime-Robo
 **1 st place** World Robotics Sailing Competition 2016 *micro-sailing boat class*, Portugal
 
 **1 st place** World Robotics Sailing Competition 2017 *micro-sailing boat class*, Norway
+
+**1 st place** World Robotics Sailing Competition 2018 *micro-sailing boat class*, UK
+
 ## Resources
 [Lester Gilbert's Radio Sailing](http://www.onemetre.net):
 The encyclopaedia of one metre class sailing boat.  
