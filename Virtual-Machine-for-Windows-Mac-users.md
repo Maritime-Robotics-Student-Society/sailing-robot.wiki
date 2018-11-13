@@ -8,7 +8,7 @@ For Windows/macOS user:
 
  * Download a copy of VirtualBox from <https://www.virtualbox.org>
  * Download [64 bit version](https://cdn.ubiquityrobotics.net/workstation-1.0.1.zip) VM image
- * Open VirtualBox app and import the image you have just downloaded
+ * Open VirtualBox app and import the image you have just downloaded with the option 'Use the existing virtual hard disk file'
 
 ![Import](https://i.imgur.com/P3vhzJv.png)
 
